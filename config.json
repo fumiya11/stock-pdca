@@ -11,7 +11,7 @@
   "max_hold_weeks": 6,
   "benchmark": "1306.T",
   "ai": {
-    "openai": {"enabled": true, "label": "ChatGPT", "model": "gpt-5-mini"},
+    "openai": {"enabled": true, "label": "ChatGPT", "model": "gpt-6-luna"},
     "gemini": {"enabled": true, "label": "Gemini", "model": "gemini-flash-latest"},
     "claude": {"enabled": true, "label": "Claude", "model": "claude-haiku-5-5"}
   },
