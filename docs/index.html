@@ -1,0 +1,308 @@
+<!doctype html>
+<html lang="ja">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>株PDCAノート</title>
+<meta name="robots" content="noindex">
+<style>
+:root{
+  --bg:#f6f5f1;--card:#ffffff;--ink:#1d1f22;--sub:#6b6f76;--line:#e4e2dc;
+  --up:#c0392b;--down:#1f7a4d;--accent:#2b4c7e;--soft:#eef2f8;--warn:#9a6b00;--warnbg:#fff6df;
+  --ai-openai:#10a37f;--ai-gemini:#4c7cf3;--ai-claude:#c76a3a;
+}
+@media (prefers-color-scheme: dark){
+  :root{--bg:#141517;--card:#1d1f22;--ink:#ecebe7;--sub:#9a9ea5;--line:#2e3135;
+    --up:#ff7b6b;--down:#4cc38a;--accent:#8fb0e6;--soft:#232a35;--warn:#e8b84a;--warnbg:#2d2614}
+}
+*{box-sizing:border-box}
+body{margin:0;background:var(--bg);color:var(--ink);
+  font-family:"Hiragino Sans","Noto Sans JP","Yu Gothic UI",system-ui,sans-serif;line-height:1.6;font-size:15px}
+.wrap{max-width:980px;margin:0 auto;padding:20px 16px 60px}
+header{display:flex;justify-content:space-between;align-items:flex-end;gap:12px;flex-wrap:wrap;margin-bottom:14px}
+h1{font-size:22px;margin:0;letter-spacing:.02em}
+.meta{color:var(--sub);font-size:12.5px}
+.badge{display:inline-block;padding:2px 10px;border-radius:99px;font-size:12px;font-weight:600;
+  background:var(--warnbg);color:var(--warn);border:1px solid color-mix(in srgb,var(--warn) 30%,transparent)}
+.card{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:18px;margin:14px 0}
+.card h2{font-size:16px;margin:0 0 12px;display:flex;gap:8px;align-items:baseline;flex-wrap:wrap}
+.card h2 small{color:var(--sub);font-weight:400;font-size:12.5px}
+.kpis{display:grid;grid-template-columns:repeat(auto-fit,minmax(150px,1fr));gap:10px}
+.kpi{background:var(--soft);border-radius:10px;padding:10px 12px}
+.kpi .l{font-size:12px;color:var(--sub)}.kpi .v{font-size:20px;font-weight:700;font-variant-numeric:tabular-nums}
+.kpi .s{font-size:12px;color:var(--sub)}
+.up{color:var(--up)}.down{color:var(--down)}
+.order{border:1px solid var(--line);border-radius:12px;padding:12px 14px;margin:10px 0}
+.order.buy{border-left:5px solid var(--up)}.order.sell{border-left:5px solid var(--down)}
+.order .top{display:flex;justify-content:space-between;gap:8px;flex-wrap:wrap;align-items:baseline}
+.order .nm{font-weight:700;font-size:16px}.order .cd{color:var(--sub);font-size:13px;margin-left:6px}
+.order .how{background:var(--soft);border-radius:8px;padding:8px 10px;margin-top:8px;font-size:14px}
+.order .how b{font-variant-numeric:tabular-nums}
+.chips{display:flex;gap:6px;flex-wrap:wrap;margin-top:8px;align-items:center}
+.chip{font-size:12px;padding:2px 8px;border-radius:99px;color:#fff}
+.chip.openai{background:var(--ai-openai)}.chip.gemini{background:var(--ai-gemini)}.chip.claude{background:var(--ai-claude)}
+.reasons{margin:6px 0 0;padding-left:18px;font-size:13px;color:var(--sub)}
+.ai-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(260px,1fr));gap:10px}
+.ai{border:1px solid var(--line);border-radius:12px;padding:12px;border-top:4px solid var(--sub)}
+.ai.openai{border-top-color:var(--ai-openai)}.ai.gemini{border-top-color:var(--ai-gemini)}.ai.claude{border-top-color:var(--ai-claude)}
+.ai h3{margin:0 0 6px;font-size:14px}.ai p{margin:4px 0;font-size:13.5px}
+.ai .err{color:var(--warn)}
+table{width:100%;border-collapse:collapse;font-size:13.5px;font-variant-numeric:tabular-nums}
+th,td{text-align:left;padding:7px 6px;border-bottom:1px solid var(--line);white-space:nowrap}
+th{color:var(--sub);font-weight:500;font-size:12px}
+td.r,th.r{text-align:right}
+.scroll{overflow-x:auto}
+.empty{color:var(--sub);font-size:14px;padding:6px 0}
+.note{font-size:12.5px;color:var(--sub)}
+.chart svg{width:100%;height:auto;display:block}
+.legend{display:flex;gap:14px;font-size:12px;color:var(--sub);margin-top:6px}
+.legend i{display:inline-block;width:14px;height:3px;border-radius:2px;vertical-align:middle;margin-right:4px}
+ul.log{list-style:none;margin:0;padding:0;font-size:13.5px}
+ul.log li{padding:5px 0;border-bottom:1px dashed var(--line)}
+ul.log time{color:var(--sub);font-size:12px;margin-right:8px;font-variant-numeric:tabular-nums}
+footer{font-size:12px;color:var(--sub);margin-top:24px}
+.banner{border-radius:10px;padding:10px 12px;margin:0 0 12px;font-size:14px}
+.banner.ok{background:var(--soft)}.banner.ng{background:var(--warnbg);color:var(--warn)}
+.tag{display:inline-block;font-size:11.5px;padding:1px 7px;border-radius:6px;background:var(--soft);color:var(--sub);margin-left:6px}
+.sub-h{font-size:13px;color:var(--sub);margin:14px 0 4px;font-weight:600}
+.bt{display:grid;grid-template-columns:repeat(auto-fit,minmax(260px,1fr));gap:10px}
+.bt .box{border:1px solid var(--line);border-radius:12px;padding:12px}
+.bt .box h3{margin:0 0 6px;font-size:14px}
+.verdict{border-radius:10px;padding:10px 12px;margin:10px 0;font-size:14px;background:var(--soft)}
+</style>
+</head>
+<body>
+<div class="wrap">
+  <header>
+    <div>
+      <h1>株PDCAノート</h1>
+      <div class="meta" id="meta">読み込み中…</div>
+    </div>
+    <span class="badge" id="mode"></span>
+  </header>
+
+  <section class="card">
+    <h2>今週の注文 <small id="weekDate"></small></h2>
+    <div id="market"></div>
+    <div id="orders"></div>
+    <p class="note" id="decisionNote"></p>
+    <div id="excluded"></div>
+  </section>
+
+  <section class="card">
+    <h2>成績 <small>仮想資金の推移と TOPIX 連動ETF の比較</small></h2>
+    <div class="kpis" id="kpis"></div>
+    <div class="chart" id="chart"></div>
+    <div class="legend"><span><i style="background:var(--accent)"></i>このアプリ</span><span><i style="background:var(--sub)"></i>TOPIX（1306）</span></div>
+  </section>
+
+  <section class="card">
+    <h2>3つのAIの審査 <small>適時開示・ニュースを読んだうえでの拒否と振り返り</small></h2>
+    <div class="ai-grid" id="ais"></div>
+  </section>
+
+  <section class="card">
+    <h2>答え合わせ <small>提案から1週間後の平均騰落率</small></h2>
+    <div class="scroll"><table id="picks"></table></div>
+    <div class="sub-h">AIの拒否の目利き（拒否しなかった候補 − 拒否した候補。プラスなら下がる銘柄をうまく避けている）</div>
+    <div class="scroll"><table id="edge"></table></div>
+  </section>
+
+  <section class="card">
+    <h2>過去10年の検証 <small id="btDate">月1回、設定の見直しに使います</small></h2>
+    <div id="bt"></div>
+  </section>
+
+  <section class="card">
+    <h2>保有中の銘柄</h2>
+    <div class="scroll"><table id="positions"></table></div>
+  </section>
+
+  <section class="card">
+    <h2>いまの設定と変更履歴 <small>Act</small></h2>
+    <div id="act"></div>
+  </section>
+
+  <section class="card">
+    <h2>売買の記録</h2>
+    <div class="scroll"><table id="trades"></table></div>
+  </section>
+
+  <section class="card">
+    <h2>今日のマーケット <small id="dailyDate"></small></h2>
+    <div class="scroll"><table id="daily"></table></div>
+  </section>
+
+  <section class="card">
+    <h2>出来事</h2>
+    <ul class="log" id="events"></ul>
+  </section>
+
+  <footer>
+    このページは研究・学習用のシミュレーション結果です。特定銘柄の売買を勧めるものではなく、
+    投資判断と結果はご自身の責任となります。AIの判断は誤ることがあります。
+  </footer>
+</div>
+
+<script>
+const yen = v => v == null ? "—" : Math.round(v).toLocaleString("ja-JP") + "円";
+const num = v => v == null ? "—" : Math.round(v).toLocaleString("ja-JP");
+const pct = (v, d = 1) => v == null ? "—" : (v > 0 ? "+" : "") + (v * 100).toFixed(d) + "%";
+const cls = v => v == null ? "" : v > 0 ? "up" : v < 0 ? "down" : "";
+const code = c => String(c).replace(".T", "");
+const esc = s => String(s ?? "").replace(/[&<>"]/g, m => ({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;"}[m]));
+const $ = id => document.getElementById(id);
+const FN = {mom20:"20日の勢い", mom60:"60日の勢い", trend:"トレンド", rsi:"押し目(RSI)", volume:"出来高増",
+            lowvol:"値動きの穏やかさ", rev5:"短期の戻り", high52:"52週高値への近さ"};
+
+fetch("data.json?" + Date.now()).then(r => r.json()).then(render).catch(e => {
+  $("meta").textContent = "データがまだありません。GitHub Actions の daily を一度実行してください。";
+});
+
+function chips(votes, labels, prefix = "") {
+  return (votes && votes.length) ? `<div class="chips">${prefix}${votes.map(v =>
+    `<span class="chip ${v.ai}">${esc(labels[v.ai] || v.ai)}</span>`).join("")}</div>` : "";
+}
+const reasons = (votes, L) => (votes && votes.length) ? `<ul class="reasons">${votes.map(v => `<li>${esc(L[v.ai]||v.ai)}：${esc(v.reason)}</li>`).join("")}</ul>` : "";
+
+function render(d) {
+  const L = d.labels || {};
+  $("meta").textContent = `最終更新 ${d.generated}` + (d.paper_start ? `　開始 ${d.paper_start}` : "");
+  $("mode").textContent = d.mode === "paper"
+    ? `仮想売買 ${d.weeks_elapsed ?? 1}週目` + ((d.weeks_elapsed || 0) >= 5 ? "（実運用に移るか判断できる時期です）" : "")
+    : "実運用";
+
+  const w = d.latest_week;
+  if (!w) {
+    $("orders").innerHTML = `<p class="empty">最初の週次レビュー（土曜の朝）が終わると、ここに注文が出ます。</p>`;
+  } else {
+    $("weekDate").textContent = `${w.date} 作成・週明けの寄付で発注`;
+    const m = w.market || {};
+    if (m.bench) $("market").innerHTML = `<div class="banner ${m.ok ? "ok" : "ng"}">地合い：TOPIX連動ETF ${num(m.bench)}円 ／ ${m.ma_days}日線 ${num(m.ma)}円 → ` +
+      (m.ok ? (m.bench >= m.ma ? "上向きなので新規買いOK" : "フィルターがオフのため買いOK") : "下向きなので<b>新規の買いは見送り</b>") + `</div>`;
+    const dec = w.decision;
+    let h = "";
+    for (const s of dec.sell) h += `<div class="order sell"><div class="top"><div><span class="nm">売り ${esc(s.name)}</span><span class="cd">${code(s.code)}</span></div></div>
+      <div class="how">${esc(s.order)}<br><span class="note">理由：${esc(s.reason)}</span></div>${chips(s.votes, L)}${reasons(s.votes, L)}</div>`;
+    for (const b of dec.buy) h += `<div class="order buy"><div class="top"><div><span class="nm">買い ${esc(b.name)}</span><span class="cd">${code(b.code)}</span>
+      ${b.earnings ? `<span class="tag">次の決算 ${b.earnings}</span>` : `<span class="tag">決算日 不明</span>`}</div>
+      <span class="note">金曜終値 ${num(b.ref_price)}円・スコア ${b.score.toFixed(2)}</span></div>
+      <div class="how">寄付で成行買い <b>${num(b.shares)}株</b>　→ 約定後にOCO：損切り逆指値 <b>${num(b.stop_price)}円</b> ／ 利確指値 <b>${num(b.target_price)}円</b></div>
+      ${b.objections && b.objections.length ? chips(b.objections, L, '<span class="note">反対（少数）：</span>') + reasons(b.objections, L) : '<div class="chips"><span class="note">3つのAIとも反対なし</span></div>'}</div>`;
+    $("orders").innerHTML = h || `<p class="empty">今週は売買なし。現金のまま様子を見ます。</p>`;
+    $("decisionNote").textContent = dec.note + (d.mode === "paper" ? "。仮想売買中なので、実際の注文は不要です。" : "");
+    let ex = "";
+    if (dec.rejected && dec.rejected.length) ex += `<div class="sub-h">AIが拒否した候補</div>` + dec.rejected.map(r =>
+      `<div class="order"><span class="nm" style="font-size:14px">${esc(r.name)}</span><span class="cd">${code(r.code)}</span>${chips(r.votes, L)}${reasons(r.votes, L)}</div>`).join("");
+    if (w.skipped_earnings && w.skipped_earnings.length) ex += `<div class="sub-h">決算が近いので外した候補</div><p class="note">` +
+      w.skipped_earnings.map(s => `${esc(s.name)}（${s.earnings}）`).join("、") + `</p>`;
+    $("excluded").innerHTML = ex;
+  }
+
+  const hist = d.equity_history || [];
+  const last = hist[hist.length - 1];
+  const c = w ? w.check : {};
+  const cum = last ? last.equity / d.initial_cash - 1 : null;
+  const bcum = hist.length ? last.bench / hist[0].bench - 1 : null;
+  $("kpis").innerHTML = [
+    ["評価額", yen(d.portfolio.equity), `現金 ${yen(d.portfolio.cash)}`],
+    ["通算損益", `<span class="${cls(cum)}">${pct(cum)}</span>`, `TOPIX ${pct(bcum)}`],
+    ["1回あたりの期待値", `<span class="${cls(c.avg_trade_return)}">${pct(c.avg_trade_return, 2)}</span>`, `決済 ${c.closed_trades ?? 0}回`],
+    ["勝率", c.win_rate == null ? "—" : (c.win_rate * 100).toFixed(0) + "%", `損益比 ${c.payoff ?? "—"}（平均利益÷平均損失）`],
+  ].map(([l, v, s]) => `<div class="kpi"><div class="l">${l}</div><div class="v">${v}</div><div class="s">${s}</div></div>`).join("");
+  drawChart(hist, d.initial_cash);
+
+  if (w) {
+    $("ais").innerHTML = Object.keys(L).map(k => {
+      const op = (w.opinions || {})[k], err = (w.errors || {})[k];
+      if (!op) return `<div class="ai ${k}"><h3>${esc(L[k])}</h3><p class="err">${esc(err || "今回は不参加")}</p></div>`;
+      const list = (xs) => (xs || []).filter(x => x && x.code).map(x => `${esc(code(x.code))}（${esc(x.reason)}）`).join("、") || "なし";
+      return `<div class="ai ${k}"><h3>${esc(L[k])}</h3><p>${esc(op.review)}</p>
+        <p><b>拒否：</b>${list(op.veto)}</p><p><b>売り警告：</b>${list(op.sell_alerts)}</p>
+        ${op.risk_note ? `<p class="note">注意：${esc(op.risk_note)}</p>` : ""}</div>`;
+    }).join("");
+  } else $("ais").innerHTML = `<p class="empty">週次レビュー後に表示されます。</p>`;
+
+  const sb = d.scoreboard || {};
+  const table = (obj, names, empty) => {
+    const rows = Object.entries(obj || {});
+    return rows.length ? `<tr><th></th><th class="r">週数</th><th class="r">平均</th><th class="r">プラスの週</th><th class="r">直近</th></tr>` +
+      rows.map(([k, v]) => { const lr = v.history[v.history.length - 1]?.ret;
+        return `<tr><td>${esc(names[k] || k)}</td><td class="r">${v.weeks}</td><td class="r ${cls(v.avg)}">${pct(v.avg, 2)}</td>
+        <td class="r">${v.wins}/${v.weeks}</td><td class="r ${cls(lr)}">${pct(lr, 2)}</td></tr>`; }).join("")
+      : `<tr><td class="empty">${empty}</td></tr>`;
+  };
+  $("picks").innerHTML = table(sb.picks, {rule: "ルールのみ（スコア上位）", final: "最終判断（AIの拒否後）"}, "2週目のレビューから答え合わせが始まります。");
+  $("edge").innerHTML = table(sb.veto_edge, L, "AIが拒否した銘柄が出ると集計が始まります。");
+
+  renderBacktest(d.backtest);
+
+  const ps = d.portfolio.positions;
+  $("positions").innerHTML = ps.length ? `<tr><th>銘柄</th><th class="r">株数</th><th class="r">取得</th><th class="r">現在</th><th class="r">損益</th><th class="r">損切り</th><th class="r">利確</th><th>購入日</th></tr>` +
+    ps.map(p => { const r = p.last_price / p.entry_price - 1;
+      return `<tr><td>${esc(p.name)} <span class="note">${code(p.code)}</span></td><td class="r">${num(p.shares)}</td><td class="r">${num(p.entry_price)}</td>
+      <td class="r">${num(p.last_price)}</td><td class="r ${cls(r)}">${pct(r)}</td><td class="r">${num(p.stop_price)}</td><td class="r">${num(p.target_price)}</td><td>${p.entry_date}</td></tr>`; }).join("")
+    : `<tr><td class="empty">保有なし</td></tr>`;
+
+  const pr = d.params;
+  $("act").innerHTML = `<p class="note">出どころ：${esc(pr.source || "初期値")}</p>
+    <p class="note">重み：${Object.entries(pr.weights).filter(([k, v]) => v > 0).map(([k, v]) => `${FN[k] || k} ${(v * 100).toFixed(0)}%`).join(" / ")}</p>
+    <p class="note">損切り：ATR×${pr.atr_stop_mult}　利確：ATR×${pr.atr_target_mult}　地合いフィルター：${pr.regime_filter ? `あり（TOPIX ${pr.regime_ma}日線）` : "なし"}</p>` +
+    ((d.params_history || []).length ? `<ul class="log">${d.params_history.map(x => `<li><time>${x.date}</time>${(x.changes || []).map(esc).join("、")}<br><span class="note">${esc(x.reason || "")}</span></li>`).join("")}</ul>`
+      : `<p class="empty">まだ切り替えはありません。設定の見直しは月1回、過去検証で今より良いと確認できたときだけ行います。</p>`);
+
+  const tr = d.trades || [];
+  $("trades").innerHTML = tr.length ? `<tr><th>銘柄</th><th>購入日</th><th>売却日</th><th class="r">損益</th><th class="r">率</th><th>理由</th></tr>` +
+    tr.map(t => `<tr><td>${esc(t.name)}</td><td>${t.entry_date}</td><td>${t.exit_date}</td><td class="r ${cls(t.pnl)}">${num(t.pnl)}</td>
+      <td class="r ${cls(t.pnl_pct)}">${pct(t.pnl_pct)}</td><td>${esc(t.reason)}</td></tr>`).join("")
+    : `<tr><td class="empty">まだ決済はありません。</td></tr>`;
+
+  if (d.daily) {
+    $("dailyDate").textContent = `${d.daily.date} 引け時点のスコア上位`;
+    $("daily").innerHTML = `<tr><th>#</th><th>銘柄</th><th class="r">終値</th><th class="r">スコア</th><th class="r">RSI</th><th class="r">1週</th></tr>` +
+      d.daily.top.map((r, i) => `<tr><td>${i + 1}</td><td>${esc(r.name)} <span class="note">${code(r.code)}</span></td><td class="r">${num(r.close)}</td>
+      <td class="r">${r.score.toFixed(2)}</td><td class="r">${r.rsi_raw}</td><td class="r ${cls(r.chg1w)}">${pct(r.chg1w)}</td></tr>`).join("");
+  }
+  $("events").innerHTML = (d.events || []).map(e => `<li><time>${e.date}</time>${esc(e.text)}</li>`).join("") || `<li class="empty">まだありません</li>`;
+}
+
+function renderBacktest(bt) {
+  if (!bt) { $("bt").innerHTML = `<p class="empty">最初の週次レビューで実行されます。</p>`; return; }
+  $("btDate").textContent = `${bt.date} 実行・学習 ${bt.period[0]}〜${bt.period[1]}／検証 ${bt.period[1]}〜${bt.period[2]}`;
+  const box = (title, r) => {
+    const m = r.valid || {}, a = r.all || {};
+    return `<div class="box"><h3>${esc(title)}</h3><p class="note">${esc(r.label)}</p><table>
+      <tr><th></th><th class="r">全期間</th><th class="r">検証期間</th></tr>
+      <tr><td>年率リターン</td><td class="r ${cls(a.cagr)}">${pct(a.cagr)}</td><td class="r ${cls(m.cagr)}">${pct(m.cagr)}</td></tr>
+      <tr><td>TOPIX 年率</td><td class="r">${pct(a.bench_cagr)}</td><td class="r">${pct(m.bench_cagr)}</td></tr>
+      <tr><td>最大の落ち込み</td><td class="r">${pct(-a.max_dd)}</td><td class="r">${pct(-m.max_dd)}</td></tr>
+      <tr><td>勝率</td><td class="r">${a.win_rate == null ? "—" : (a.win_rate * 100).toFixed(0) + "%"}</td><td class="r">${m.win_rate == null ? "—" : (m.win_rate * 100).toFixed(0) + "%"}</td></tr>
+      <tr><td>1回の期待値</td><td class="r ${cls(a.expectancy)}">${pct(a.expectancy, 2)}</td><td class="r ${cls(m.expectancy)}">${pct(m.expectancy, 2)}</td></tr>
+      <tr><td>売買回数</td><td class="r">${a.trades ?? "—"}</td><td class="r">${m.trades ?? "—"}</td></tr></table></div>`;
+  };
+  $("bt").innerHTML = `<div class="verdict">${bt.adopted ? "✅ " : "⏸ "}${esc(bt.reason)}（${bt.n_configs}通りを比較）</div>
+    <div class="bt">${box("今の設定", bt.current)}${bt.best.label !== bt.current.label ? box("学習期間で1位", bt.best) : ""}</div>
+    <ul class="reasons" style="margin-top:10px">${bt.notes.map(n => `<li>${esc(n)}</li>`).join("")}</ul>`;
+}
+
+function drawChart(hist, initial) {
+  const el = $("chart");
+  if (hist.length < 2) { el.innerHTML = `<p class="empty">2営業日分たまるとグラフが出ます。</p>`; return; }
+  const W = 900, H = 220, P = {l: 44, r: 10, t: 10, b: 22};
+  const a = hist.map(h => h.equity / initial * 100), b = hist.map(h => h.bench / hist[0].bench * 100);
+  const lo = Math.min(...a, ...b), hi = Math.max(...a, ...b), pad = (hi - lo) * .1 || 1;
+  const y0 = lo - pad, y1 = hi + pad, n = hist.length;
+  const X = i => P.l + (W - P.l - P.r) * i / (n - 1), Y = v => P.t + (H - P.t - P.b) * (1 - (v - y0) / (y1 - y0));
+  const path = arr => arr.map((v, i) => `${i ? "L" : "M"}${X(i).toFixed(1)},${Y(v).toFixed(1)}`).join("");
+  const ticks = [y0 + pad, (y0 + y1) / 2, y1 - pad];
+  el.innerHTML = `<svg viewBox="0 0 ${W} ${H}" role="img" aria-label="評価額の推移">
+    ${ticks.map(t => `<line x1="${P.l}" x2="${W - P.r}" y1="${Y(t)}" y2="${Y(t)}" stroke="var(--line)"/><text x="${P.l - 6}" y="${Y(t) + 4}" text-anchor="end" font-size="11" fill="var(--sub)">${t.toFixed(0)}</text>`).join("")}
+    <line x1="${P.l}" x2="${W - P.r}" y1="${Y(100)}" y2="${Y(100)}" stroke="var(--sub)" stroke-dasharray="3 4" opacity=".5"/>
+    <path d="${path(b)}" fill="none" stroke="var(--sub)" stroke-width="1.6"/>
+    <path d="${path(a)}" fill="none" stroke="var(--accent)" stroke-width="2.4"/>
+    <text x="${P.l}" y="${H - 4}" font-size="11" fill="var(--sub)">${hist[0].date}</text>
+    <text x="${W - P.r}" y="${H - 4}" font-size="11" fill="var(--sub)" text-anchor="end">${hist[n - 1].date}</text></svg>`;
+}
+</script>
+</body>
+</html>
