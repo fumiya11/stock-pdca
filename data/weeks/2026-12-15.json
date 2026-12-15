@@ -23,26 +23,8 @@
     "filter_on": true
   },
   "opinions": {
-    "gemini": {
-      "review": "TOPIXが75日移動平均線を下回っており、レジームフィルターにより新規買い付けは停止されています。保有銘柄および直近の取引はなく、全額キャッシュを維持して相場の軟調局面における元本毀損を適切に回避できています。",
-      "veto": [],
-      "sell_alerts": [],
-      "param_suggestions": {
-        "weights": {
-          "mom20": 0.05,
-          "mom60": 0.15,
-          "trend": 0.2,
-          "rsi": 0.05,
-          "volume": 0.05,
-          "lowvol": 0.25,
-          "rev5": 0.05,
-          "high52": 0.2
-        }
-      },
-      "risk_note": "市場全体が75日線を下回る下落トレンドにあります。新規買い停止ルールを遵守し、地合いの好転を確認するまでキャッシュ維持を徹底してください。"
-    },
     "claude": {
-      "review": "今週は初回の週で、保有・候補・取引実績はいずれもありません。市場判定は、TOPIX連動ETFの終値398.4円が75日線418.4円を下回っており、新規買い不可です。レジーム・フィルターが作動しているため、今週は発注なしが妥当です。パフォーマンスも0%で、評価できる結果はありません。",
+      "review": "初週で取引と成績はなく、評価対象の候補も保有もありません。TOPIX連動ETFの終値398.4は75日線418.4を下回っており、レジームフィルターにより新規買いは停止中です。この状況では候補が出ないのが仕様どおりの動作です。過去の検証データがないため、重みは現行設定を維持します。",
       "veto": [],
       "sell_alerts": [],
       "param_suggestions": {
@@ -57,11 +39,12 @@
           "high52": 0.35
         }
       },
-      "risk_note": "地合いが75日線を下回っているため新規買いは停止中。ETFが75日線を回復するまで発注を見送る。"
+      "risk_note": "地合いが75日線を下回っているため新規買いは停止中です。ETF終値が75日線を回復するまで発注を見送ってください。回復後も候補の材料（開示・決算日）を確認してから発注してください。"
     }
   },
   "errors": {
-    "openai": "RuntimeError: HTTP 404: {\n    \"error\": {\n        \"message\": \"The model `gpt-5-mini` has been deprecated, learn more here: https://platform.openai.com/docs/deprecations\",\n        \"type\": \"invalid_request_error\",\n        \"param\": null,\n        \"code\": \"model_not_found\"\n    }\n}\n"
+    "openai": "RuntimeError: HTTP 429",
+    "gemini": "RuntimeError: HTTP 503"
   },
   "labels": {
     "openai": "ChatGPT",
@@ -73,12 +56,10 @@
     "sell": [],
     "rejected": [],
     "note": "TOPIXが移動平均を下回っているため、今週は新規の買いを見送ります（地合いフィルター）",
-    "veto_votes": 2,
+    "veto_votes": 1,
     "all_vetoes": {}
   },
-  "param_changes": [
-    "過去検証により「高値圏＋低ボラ／損切りATR×2.0・利確ATR×4.0／地合いあり」に切り替え"
-  ],
+  "param_changes": [],
   "params_used": {
     "weights": {
       "mom20": 0.0,
