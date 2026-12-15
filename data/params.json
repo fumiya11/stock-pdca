@@ -1,0 +1,17 @@
+{
+  "weights": {
+    "mom20": 0.0,
+    "mom60": 0.15,
+    "trend": 0.2,
+    "rsi": 0.0,
+    "volume": 0.0,
+    "lowvol": 0.3,
+    "rev5": 0.0,
+    "high52": 0.35
+  },
+  "atr_stop_mult": 2.0,
+  "atr_target_mult": 4.0,
+  "regime_filter": true,
+  "regime_ma": 75,
+  "source": "2026-12-15 の過去検証で採用：高値圏＋低ボラ／損切りATR×2.0・利確ATR×4.0／地合いあり"
+}

@@ -1,0 +1,99 @@
+{
+  "date": "2026-12-15",
+  "mode": "paper",
+  "check": {
+    "date": "2026-12-15",
+    "equity": 1000000,
+    "week_return": 0.0,
+    "bench_week_return": 0.0,
+    "cum_return": 0.0,
+    "bench_cum_return": 0.0,
+    "closed_trades": 0,
+    "recent_trades": [],
+    "proposal_eval": {},
+    "veto_edge": {}
+  },
+  "candidates": [],
+  "skipped_earnings": [],
+  "market": {
+    "ok": false,
+    "bench": 398.4,
+    "ma": 418.4,
+    "ma_days": 75,
+    "filter_on": true
+  },
+  "opinions": {
+    "gemini": {
+      "review": "TOPIXが75日移動平均線を下回っており、レジームフィルターにより新規買い付けは停止されています。保有銘柄および直近の取引はなく、全額キャッシュを維持して相場の軟調局面における元本毀損を適切に回避できています。",
+      "veto": [],
+      "sell_alerts": [],
+      "param_suggestions": {
+        "weights": {
+          "mom20": 0.05,
+          "mom60": 0.15,
+          "trend": 0.2,
+          "rsi": 0.05,
+          "volume": 0.05,
+          "lowvol": 0.25,
+          "rev5": 0.05,
+          "high52": 0.2
+        }
+      },
+      "risk_note": "市場全体が75日線を下回る下落トレンドにあります。新規買い停止ルールを遵守し、地合いの好転を確認するまでキャッシュ維持を徹底してください。"
+    },
+    "claude": {
+      "review": "今週は初回の週で、保有・候補・取引実績はいずれもありません。市場判定は、TOPIX連動ETFの終値398.4円が75日線418.4円を下回っており、新規買い不可です。レジーム・フィルターが作動しているため、今週は発注なしが妥当です。パフォーマンスも0%で、評価できる結果はありません。",
+      "veto": [],
+      "sell_alerts": [],
+      "param_suggestions": {
+        "weights": {
+          "mom20": 0.0,
+          "mom60": 0.15,
+          "trend": 0.2,
+          "rsi": 0.0,
+          "volume": 0.0,
+          "lowvol": 0.3,
+          "rev5": 0.0,
+          "high52": 0.35
+        }
+      },
+      "risk_note": "地合いが75日線を下回っているため新規買いは停止中。ETFが75日線を回復するまで発注を見送る。"
+    }
+  },
+  "errors": {
+    "openai": "RuntimeError: HTTP 404: {\n    \"error\": {\n        \"message\": \"The model `gpt-5-mini` has been deprecated, learn more here: https://platform.openai.com/docs/deprecations\",\n        \"type\": \"invalid_request_error\",\n        \"param\": null,\n        \"code\": \"model_not_found\"\n    }\n}\n"
+  },
+  "labels": {
+    "openai": "ChatGPT",
+    "gemini": "Gemini",
+    "claude": "Claude"
+  },
+  "decision": {
+    "buy": [],
+    "sell": [],
+    "rejected": [],
+    "note": "TOPIXが移動平均を下回っているため、今週は新規の買いを見送ります（地合いフィルター）",
+    "veto_votes": 2,
+    "all_vetoes": {}
+  },
+  "param_changes": [
+    "過去検証により「高値圏＋低ボラ／損切りATR×2.0・利確ATR×4.0／地合いあり」に切り替え"
+  ],
+  "params_used": {
+    "weights": {
+      "mom20": 0.0,
+      "mom60": 0.15,
+      "trend": 0.2,
+      "rsi": 0.0,
+      "volume": 0.0,
+      "lowvol": 0.3,
+      "rev5": 0.0,
+      "high52": 0.35
+    },
+    "atr_stop_mult": 2.0,
+    "atr_target_mult": 4.0,
+    "regime_filter": true,
+    "regime_ma": 75,
+    "source": "2026-12-15 の過去検証で採用：高値圏＋低ボラ／損切りATR×2.0・利確ATR×4.0／地合いあり"
+  }
+}

@@ -1,0 +1,450 @@
+{
+  "date": "2026-12-15",
+  "period": [
+    "2017-12-26",
+    "2024-04-06",
+    "2026-12-15"
+  ],
+  "n_configs": 41,
+  "adopted": true,
+  "reason": "見ていない期間（検証期間）でも今の設定を上回ったため採用します",
+  "current": {
+    "label": "現在の設定",
+    "train": {
+      "cagr": 0.0995,
+      "max_dd": 0.1243,
+      "trades": 310,
+      "win_rate": 0.458,
+      "expectancy": 0.0104,
+      "payoff": 1.71,
+      "score": 0.801,
+      "bench_cagr": 0.0901,
+      "bench_max_dd": 0.3268
+    },
+    "valid": {
+      "cagr": 0.1605,
+      "max_dd": 0.2761,
+      "trades": 163,
+      "win_rate": 0.454,
+      "expectancy": 0.0138,
+      "payoff": 1.76,
+      "score": 0.581,
+      "bench_cagr": 0.1548,
+      "bench_max_dd": 0.9101
+    },
+    "all": {
+      "cagr": 0.1176,
+      "max_dd": 0.2866,
+      "trades": 473,
+      "win_rate": 0.457,
+      "expectancy": 0.0115,
+      "payoff": 1.73,
+      "score": 0.41,
+      "bench_cagr": 0.1102,
+      "bench_max_dd": 0.9101
+    }
+  },
+  "best": {
+    "label": "高値圏＋低ボラ／損切りATR×2.0・利確ATR×4.0／地合いあり",
+    "train": {
+      "cagr": 0.1265,
+      "max_dd": 0.0824,
+      "trades": 366,
+      "win_rate": 0.47,
+      "expectancy": 0.0106,
+      "payoff": 1.73,
+      "score": 1.536,
+      "bench_cagr": 0.0901,
+      "bench_max_dd": 0.3268
+    },
+    "valid": {
+      "cagr": 0.1865,
+      "max_dd": 0.1582,
+      "trades": 179,
+      "win_rate": 0.464,
+      "expectancy": 0.014,
+      "payoff": 1.79,
+      "score": 1.179,
+      "bench_cagr": 0.1548,
+      "bench_max_dd": 0.9101
+    },
+    "all": {
+      "cagr": 0.1447,
+      "max_dd": 0.1582,
+      "trades": 545,
+      "win_rate": 0.468,
+      "expectancy": 0.0117,
+      "payoff": 1.75,
+      "score": 0.915,
+      "bench_cagr": 0.1102,
+      "bench_max_dd": 0.9101
+    }
+  },
+  "ranking": [
+    {
+      "label": "高値圏＋低ボラ／損切りATR×2.0・利確ATR×4.0／地合いあり",
+      "train": {
+        "cagr": 0.1265,
+        "max_dd": 0.0824,
+        "trades": 366,
+        "win_rate": 0.47,
+        "expectancy": 0.0106,
+        "payoff": 1.73,
+        "score": 1.536,
+        "bench_cagr": 0.0901,
+        "bench_max_dd": 0.3268
+      },
+      "valid": {
+        "cagr": 0.1865,
+        "max_dd": 0.1582,
+        "trades": 179,
+        "win_rate": 0.464,
+        "expectancy": 0.014,
+        "payoff": 1.79,
+        "score": 1.179,
+        "bench_cagr": 0.1548,
+        "bench_max_dd": 0.9101
+      },
+      "all": {
+        "cagr": 0.1447,
+        "max_dd": 0.1582,
+        "trades": 545,
+        "win_rate": 0.468,
+        "expectancy": 0.0117,
+        "payoff": 1.75,
+        "score": 0.915,
+        "bench_cagr": 0.1102,
+        "bench_max_dd": 0.9101
+      }
+    },
+    {
+      "label": "リバーサル重視／損切りATR×3.0・利確ATR×3.0／地合いあり",
+      "train": {
+        "cagr": 0.1283,
+        "max_dd": 0.0921,
+        "trades": 323,
+        "win_rate": 0.594,
+        "expectancy": 0.0126,
+        "payoff": 1.09,
+        "score": 1.393,
+        "bench_cagr": 0.0901,
+        "bench_max_dd": 0.3268
+      },
+      "valid": {
+        "cagr": 0.0541,
+        "max_dd": 0.1683,
+        "trades": 149,
+        "win_rate": 0.55,
+        "expectancy": 0.0056,
+        "payoff": 0.96,
+        "score": 0.321,
+        "bench_cagr": 0.1548,
+        "bench_max_dd": 0.9101
+      },
+      "all": {
+        "cagr": 0.1062,
+        "max_dd": 0.1683,
+        "trades": 472,
+        "win_rate": 0.581,
+        "expectancy": 0.0104,
+        "payoff": 1.03,
+        "score": 0.631,
+        "bench_cagr": 0.1102,
+        "bench_max_dd": 0.9101
+      }
+    },
+    {
+      "label": "リバーサル重視／損切りATR×2.0・利確ATR×4.0／地合いなし",
+      "train": {
+        "cagr": 0.1923,
+        "max_dd": 0.1547,
+        "trades": 458,
+        "win_rate": 0.467,
+        "expectancy": 0.0131,
+        "payoff": 1.8,
+        "score": 1.243,
+        "bench_cagr": 0.0901,
+        "bench_max_dd": 0.3268
+      },
+      "valid": {
+        "cagr": 0.183,
+        "max_dd": 0.1686,
+        "trades": 177,
+        "win_rate": 0.469,
+        "expectancy": 0.0145,
+        "payoff": 1.7,
+        "score": 1.085,
+        "bench_cagr": 0.1548,
+        "bench_max_dd": 0.9101
+      },
+      "all": {
+        "cagr": 0.1902,
+        "max_dd": 0.1686,
+        "trades": 635,
+        "win_rate": 0.468,
+        "expectancy": 0.0135,
+        "payoff": 1.77,
+        "score": 1.128,
+        "bench_cagr": 0.1102,
+        "bench_max_dd": 0.9101
+      }
+    },
+    {
+      "label": "低ボラ＋押し目／損切りATR×2.0・利確ATR×4.0／地合いなし",
+      "train": {
+        "cagr": 0.1667,
+        "max_dd": 0.1368,
+        "trades": 479,
+        "win_rate": 0.459,
+        "expectancy": 0.0109,
+        "payoff": 1.85,
+        "score": 1.219,
+        "bench_cagr": 0.0901,
+        "bench_max_dd": 0.3268
+      },
+      "valid": {
+        "cagr": 0.1759,
+        "max_dd": 0.1287,
+        "trades": 199,
+        "win_rate": 0.452,
+        "expectancy": 0.0114,
+        "payoff": 1.82,
+        "score": 1.366,
+        "bench_cagr": 0.1548,
+        "bench_max_dd": 0.9101
+      },
+      "all": {
+        "cagr": 0.1697,
+        "max_dd": 0.1368,
+        "trades": 678,
+        "win_rate": 0.457,
+        "expectancy": 0.011,
+        "payoff": 1.84,
+        "score": 1.241,
+        "bench_cagr": 0.1102,
+        "bench_max_dd": 0.9101
+      }
+    },
+    {
+      "label": "リバーサル重視／損切りATR×3.0・利確ATR×3.0／地合いなし",
+      "train": {
+        "cagr": 0.2094,
+        "max_dd": 0.1729,
+        "trades": 436,
+        "win_rate": 0.596,
+        "expectancy": 0.0148,
+        "payoff": 1.13,
+        "score": 1.212,
+        "bench_cagr": 0.0901,
+        "bench_max_dd": 0.3268
+      },
+      "valid": {
+        "cagr": 0.2158,
+        "max_dd": 0.1683,
+        "trades": 179,
+        "win_rate": 0.57,
+        "expectancy": 0.0163,
+        "payoff": 1.17,
+        "score": 1.282,
+        "bench_cagr": 0.1548,
+        "bench_max_dd": 0.9101
+      },
+      "all": {
+        "cagr": 0.212,
+        "max_dd": 0.1729,
+        "trades": 615,
+        "win_rate": 0.589,
+        "expectancy": 0.0152,
+        "payoff": 1.14,
+        "score": 1.226,
+        "bench_cagr": 0.1102,
+        "bench_max_dd": 0.9101
+      }
+    },
+    {
+      "label": "高値圏＋低ボラ／損切りATR×1.5・利確ATR×3.0／地合いあり",
+      "train": {
+        "cagr": 0.1041,
+        "max_dd": 0.0907,
+        "trades": 475,
+        "win_rate": 0.446,
+        "expectancy": 0.0069,
+        "payoff": 1.77,
+        "score": 1.148,
+        "bench_cagr": 0.0901,
+        "bench_max_dd": 0.3268
+      },
+      "valid": {
+        "cagr": 0.1298,
+        "max_dd": 0.1179,
+        "trades": 239,
+        "win_rate": 0.423,
+        "expectancy": 0.0074,
+        "payoff": 1.83,
+        "score": 1.101,
+        "bench_cagr": 0.1548,
+        "bench_max_dd": 0.9101
+      },
+      "all": {
+        "cagr": 0.1123,
+        "max_dd": 0.1179,
+        "trades": 714,
+        "win_rate": 0.438,
+        "expectancy": 0.0071,
+        "payoff": 1.78,
+        "score": 0.952,
+        "bench_cagr": 0.1102,
+        "bench_max_dd": 0.9101
+      }
+    },
+    {
+      "label": "高値圏＋低ボラ／損切りATR×2.0・利確ATR×4.0／地合いなし",
+      "train": {
+        "cagr": 0.1974,
+        "max_dd": 0.1745,
+        "trades": 500,
+        "win_rate": 0.47,
+        "expectancy": 0.012,
+        "payoff": 1.78,
+        "score": 1.131,
+        "bench_cagr": 0.0901,
+        "bench_max_dd": 0.3268
+      },
+      "valid": {
+        "cagr": 0.1466,
+        "max_dd": 0.1263,
+        "trades": 202,
+        "win_rate": 0.441,
+        "expectancy": 0.0101,
+        "payoff": 1.75,
+        "score": 1.161,
+        "bench_cagr": 0.1548,
+        "bench_max_dd": 0.9101
+      },
+      "all": {
+        "cagr": 0.1825,
+        "max_dd": 0.1745,
+        "trades": 702,
+        "win_rate": 0.462,
+        "expectancy": 0.0115,
+        "payoff": 1.76,
+        "score": 1.046,
+        "bench_cagr": 0.1102,
+        "bench_max_dd": 0.9101
+      }
+    },
+    {
+      "label": "リバーサル重視／損切りATR×1.5・利確ATR×3.0／地合いなし",
+      "train": {
+        "cagr": 0.1486,
+        "max_dd": 0.1371,
+        "trades": 625,
+        "win_rate": 0.426,
+        "expectancy": 0.0075,
+        "payoff": 1.87,
+        "score": 1.084,
+        "bench_cagr": 0.0901,
+        "bench_max_dd": 0.3268
+      },
+      "valid": {
+        "cagr": 0.3304,
+        "max_dd": 0.1404,
+        "trades": 240,
+        "win_rate": 0.471,
+        "expectancy": 0.0172,
+        "payoff": 1.96,
+        "score": 2.353,
+        "bench_cagr": 0.1548,
+        "bench_max_dd": 0.9101
+      },
+      "all": {
+        "cagr": 0.201,
+        "max_dd": 0.1404,
+        "trades": 865,
+        "win_rate": 0.438,
+        "expectancy": 0.0102,
+        "payoff": 1.92,
+        "score": 1.432,
+        "bench_cagr": 0.1102,
+        "bench_max_dd": 0.9101
+      }
+    },
+    {
+      "label": "バランス／損切りATR×3.0・利確ATR×3.0／地合いあり",
+      "train": {
+        "cagr": 0.1217,
+        "max_dd": 0.1127,
+        "trades": 318,
+        "win_rate": 0.588,
+        "expectancy": 0.0124,
+        "payoff": 1.08,
+        "score": 1.081,
+        "bench_cagr": 0.0901,
+        "bench_max_dd": 0.3268
+      },
+      "valid": {
+        "cagr": 0.0968,
+        "max_dd": 0.1662,
+        "trades": 156,
+        "win_rate": 0.558,
+        "expectancy": 0.0092,
+        "payoff": 1.01,
+        "score": 0.582,
+        "bench_cagr": 0.1548,
+        "bench_max_dd": 0.9101
+      },
+      "all": {
+        "cagr": 0.1147,
+        "max_dd": 0.1662,
+        "trades": 474,
+        "win_rate": 0.578,
+        "expectancy": 0.0114,
+        "payoff": 1.04,
+        "score": 0.69,
+        "bench_cagr": 0.1102,
+        "bench_max_dd": 0.9101
+      }
+    },
+    {
+      "label": "高値圏＋低ボラ／損切りATR×3.0・利確ATR×3.0／地合いあり",
+      "train": {
+        "cagr": 0.1141,
+        "max_dd": 0.1071,
+        "trades": 346,
+        "win_rate": 0.595,
+        "expectancy": 0.0105,
+        "payoff": 1.02,
+        "score": 1.065,
+        "bench_cagr": 0.0901,
+        "bench_max_dd": 0.3268
+      },
+      "valid": {
+        "cagr": 0.2155,
+        "max_dd": 0.1517,
+        "trades": 169,
+        "win_rate": 0.586,
+        "expectancy": 0.0168,
+        "payoff": 1.19,
+        "score": 1.42,
+        "bench_cagr": 0.1548,
+        "bench_max_dd": 0.9101
+      },
+      "all": {
+        "cagr": 0.1442,
+        "max_dd": 0.1517,
+        "trades": 515,
+        "win_rate": 0.592,
+        "expectancy": 0.0126,
+        "payoff": 1.08,
+        "score": 0.951,
+        "bench_cagr": 0.1102,
+        "bench_max_dd": 0.9101
+      }
+    }
+  ],
+  "notes": [
+    "AIの拒否権と決算回避は過去データで再現できないため、ルール部分だけの検証です。",
+    "監視銘柄が今の大型株のため、過去に低迷・上場廃止した銘柄が入らず、成績はやや良く出やすい点に注意してください。",
+    "株数は端数ありで計算しています（100株単位の制約は無視）。手数料0円・寄付約定を想定。"
+  ]
+}
