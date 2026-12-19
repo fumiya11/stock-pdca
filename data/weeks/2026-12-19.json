@@ -1,0 +1,97 @@
+{
+  "date": "2026-12-19",
+  "mode": "paper",
+  "check": {
+    "date": "2026-12-19",
+    "equity": 1000000,
+    "week_return": 0.0,
+    "bench_week_return": 0.0148,
+    "cum_return": 0.0,
+    "bench_cum_return": 0.0148,
+    "closed_trades": 0,
+    "recent_trades": [],
+    "proposal_eval": {},
+    "veto_edge": {}
+  },
+  "candidates": [],
+  "skipped_earnings": [],
+  "market": {
+    "ok": false,
+    "bench": 404.3,
+    "ma": 417.2,
+    "ma_days": 75,
+    "filter_on": true
+  },
+  "opinions": {
+    "gemini": {
+      "review": "保有銘柄はなく、キャッシュ100%を維持しています。TOPIX ETFが75日移動平均線を下回り（404.3 vs 417.2）、レジームフィルターにより新規買いは停止状態です。ベンチマークは反発したものの、下落基調での無用な損失を回避し、リスク管理ルールが適切に機能しています。",
+      "veto": [],
+      "sell_alerts": [],
+      "param_suggestions": {
+        "weights": {
+          "mom20": 0.05,
+          "mom60": 0.15,
+          "trend": 0.2,
+          "rsi": 0.05,
+          "volume": 0.05,
+          "lowvol": 0.25,
+          "rev5": 0.05,
+          "high52": 0.2
+        }
+      },
+      "risk_note": "TOPIXが75日移動平均線を下回り新規買い停止中のため、相場環境が改善するまで現金比率100%を維持し資金保全を最優先とします。"
+    },
+    "claude": {
+      "review": "今週は地合いフィルターが新規買い停止を示し、候補・保有ともに0件で発注はありませんでした。結果は現金のまま0%で、ベンチマーク(TOPIX連動ETF)の+1.48%を下回りました。ただし現金待機は地合い規制どおりの動きで、規律は守られています。TOPIX ETFは終値404.3円で75日線417.2円を下回っており、判断は妥当です。今週は検証できる銘柄データがないため、重みは据え置きます。",
+      "veto": [],
+      "sell_alerts": [],
+      "param_suggestions": {
+        "weights": {
+          "mom20": 0.0,
+          "mom60": 0.15,
+          "trend": 0.2,
+          "rsi": 0.0,
+          "volume": 0.0,
+          "lowvol": 0.3,
+          "rev5": 0.0,
+          "high52": 0.35
+        }
+      },
+      "risk_note": "TOPIX ETFが75日線を下回るため新規買いは停止中です。終値が75日線を回復するまで待機し、回復後も候補の決算日と材料を確認してから発注してください。"
+    }
+  },
+  "errors": {
+    "openai": "RuntimeError: HTTP 429"
+  },
+  "labels": {
+    "openai": "ChatGPT",
+    "gemini": "Gemini",
+    "claude": "Claude"
+  },
+  "decision": {
+    "buy": [],
+    "sell": [],
+    "rejected": [],
+    "note": "TOPIXが移動平均を下回っているため、今週は新規の買いを見送ります（地合いフィルター）",
+    "veto_votes": 2,
+    "all_vetoes": {}
+  },
+  "param_changes": [],
+  "params_used": {
+    "weights": {
+      "mom20": 0.0,
+      "mom60": 0.15,
+      "trend": 0.2,
+      "rsi": 0.0,
+      "volume": 0.0,
+      "lowvol": 0.3,
+      "rev5": 0.0,
+      "high52": 0.35
+    },
+    "atr_stop_mult": 2.0,
+    "atr_target_mult": 4.0,
+    "regime_filter": true,
+    "regime_ma": 75,
+    "source": "2026-12-15 の過去検証で採用：高値圏＋低ボラ／損切りATR×2.0・利確ATR×4.0／地合いあり"
+  }
+}
