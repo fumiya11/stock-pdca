@@ -1,5 +1,5 @@
 {
-  "generated": "2027-01-02 01:03",
+  "generated": "2027-01-02 16:04",
   "mode": "paper",
   "paper_start": "2026-12-15",
   "weeks_elapsed": 3,
@@ -14,7 +14,38 @@
     "cash": 1000000,
     "equity": 1000000,
     "positions": [],
-    "pending": []
+    "pending": [
+      {
+        "side": "buy",
+        "code": "9432.T",
+        "name": "NTT",
+        "created": "2027-01-02",
+        "atr": 2.6,
+        "atr_stop_mult": 2.0,
+        "atr_target_mult": 4.0,
+        "votes": []
+      },
+      {
+        "side": "buy",
+        "code": "8766.T",
+        "name": "東京海上HD",
+        "created": "2027-01-02",
+        "atr": 12.2,
+        "atr_stop_mult": 2.0,
+        "atr_target_mult": 4.0,
+        "votes": []
+      },
+      {
+        "side": "buy",
+        "code": "8801.T",
+        "name": "三井不動産",
+        "created": "2027-01-02",
+        "atr": 28.3,
+        "atr_stop_mult": 2.0,
+        "atr_target_mult": 4.0,
+        "votes": []
+      }
+    ]
   },
   "equity_history": [
     {
@@ -76,6 +107,10 @@
   "trades": [],
   "events": [
     {
+      "date": "2027-01-02",
+      "text": "週次提案：買い3件・売り0件"
+    },
+    {
       "date": "2026-12-26",
       "text": "週次提案：買い0件・売り0件（地合いフィルターで買い停止）"
     },
@@ -97,69 +132,293 @@
     }
   ],
   "latest_week": {
-    "date": "2026-12-26",
+    "date": "2027-01-02",
     "mode": "paper",
     "check": {
-      "date": "2026-12-26",
+      "date": "2027-01-02",
       "equity": 1000000,
       "week_return": 0.0,
-      "bench_week_return": 0.0171,
+      "bench_week_return": 0.0197,
       "cum_return": 0.0,
-      "bench_cum_return": 0.0321,
+      "bench_cum_return": 0.0525,
       "closed_trades": 0,
       "recent_trades": [],
       "proposal_eval": {},
       "veto_edge": {}
     },
-    "candidates": [],
+    "candidates": [
+      {
+        "code": "9432.T",
+        "name": "NTT",
+        "close": 187.5,
+        "score": 0.89,
+        "atr": 2.6,
+        "mom20_pct": 11.7,
+        "mom60_pct": 10.4,
+        "chg1w_pct": 4.7,
+        "rsi": 78.9,
+        "volatility_pct": 16.4,
+        "from_52w_high_pct": 0.0,
+        "earnings": "2027-02-04",
+        "fundamentals": {
+          "pbr": 1.53,
+          "per": 16.33,
+          "forward_per": 12.89,
+          "dividend_yield": 2.88
+        },
+        "disclosures": [
+          "2026-12-15 （開示事項の経過）投資有価証券の売却に関するお知らせ"
+        ],
+        "news": [
+          "The Bet NTT (TSE:9432) Holders Made",
+          "Core Scientific (CORZ) Names Brittany Miller COO For AI Data Center Push",
+          "NTT Taps JV Partners to Speed Up Data Center Push"
+        ]
+      },
+      {
+        "code": "9434.T",
+        "name": "ソフトバンク",
+        "close": 258.1,
+        "score": 0.869,
+        "atr": 3.6,
+        "mom20_pct": 10.0,
+        "mom60_pct": 8.7,
+        "chg1w_pct": 2.9,
+        "rsi": 79.5,
+        "volatility_pct": 14.9,
+        "from_52w_high_pct": 0.0,
+        "earnings": "2027-02-09",
+        "fundamentals": {
+          "pbr": 3.97,
+          "per": 22.21,
+          "forward_per": 22.27,
+          "dividend_yield": 3.37
+        },
+        "disclosures": [],
+        "news": [
+          "Starlink Mobile V2 Promises SoftBank Users “Native Calls, High-Speed Apps, Streaming.” Will Verizon and AT&T Have to Sign Up Too?",
+          "Is SoftBank (TSE:9434) Undervalued On Its AI INNOVENDOR Push?",
+          "SoftBank (TSE:9434) Stock Looks Fully Priced As Its 114% Run Continues"
+        ]
+      },
+      {
+        "code": "5401.T",
+        "name": "日本製鉄",
+        "close": 735.8,
+        "score": 0.832,
+        "atr": 11.4,
+        "mom20_pct": 6.0,
+        "mom60_pct": 14.5,
+        "chg1w_pct": 5.9,
+        "rsi": 74.0,
+        "volatility_pct": 19.5,
+        "from_52w_high_pct": 0.0,
+        "earnings": "2027-02-04",
+        "fundamentals": {
+          "pbr": 0.66,
+          "per": 10.67,
+          "forward_per": 1.32,
+          "dividend_yield": 3.26
+        },
+        "disclosures": [
+          "2026-12-04 （開示事項の経過）当社子会社による自己株式の公開買付け及び当社による応募に関するお知らせ"
+        ],
+        "news": [
+          "Trump's government portfolio set to end 2026 with stakes in 41 companies after 30 additions this year",
+          "Washington Can Veto U.S. Steel “Despite Owning 0%,” per a Historian. Intel Holders Should Read Their Own Fine Print",
+          "Nvidia’s Trump Bump May Be Fleeting, Judging by the Administration’s Past Picks"
+        ]
+      },
+      {
+        "code": "7733.T",
+        "name": "オリンパス",
+        "close": 2000.0,
+        "score": 0.646,
+        "atr": 36.2,
+        "mom20_pct": 1.5,
+        "mom60_pct": 2.1,
+        "chg1w_pct": 1.2,
+        "rsi": 62.5,
+        "volatility_pct": 14.0,
+        "from_52w_high_pct": -8.6,
+        "earnings": "2027-02-12",
+        "fundamentals": {
+          "pbr": 2.81,
+          "per": 23.8,
+          "forward_per": 15.92,
+          "dividend_yield": 1.5
+        },
+        "disclosures": [],
+        "news": [
+          "Olympus (TSE:7733) Stock Looks Reasonable As Shares Sit 28% Lower",
+          "Olympus’ shares plunge following FDA warning letter over manufacturing failures",
+          "Olympus shares hit 12-week low after FDA warning over quality systems"
+        ]
+      },
+      {
+        "code": "2502.T",
+        "name": "アサヒグループHD",
+        "close": 1759.0,
+        "score": 0.62,
+        "atr": 24.1,
+        "mom20_pct": -0.2,
+        "mom60_pct": 13.9,
+        "chg1w_pct": 1.0,
+        "rsi": 33.5,
+        "volatility_pct": 12.3,
+        "from_52w_high_pct": -2.9,
+        "earnings": "2027-02-12",
+        "fundamentals": {
+          "pbr": 0.83,
+          "per": 14.44,
+          "forward_per": 12.29,
+          "dividend_yield": 3.52
+        },
+        "disclosures": [
+          "2026-12-22 （開示事項の変更）Diageo社の東アフリカ事業の株式取得日程に関するお知らせ",
+          "2026-12-07 業績連動型株式報酬制度に係る自己株式の処分に関するお知らせ",
+          "2026-12-07 株式報酬制度における株式取得に係る事項の決定に関するお知らせ"
+        ],
+        "news": [
+          "Completion of Diageo-Asahi Kenya deal delayed",
+          "Asahi Group Holdings (TSE:2502) Stock Still Looks Below Fair Value On Earnings",
+          "Asahi warns Europe, Asia Pacific tracking “below plan”"
+        ]
+      },
+      {
+        "code": "8766.T",
+        "name": "東京海上HD",
+        "close": 597.2,
+        "score": 0.619,
+        "atr": 12.2,
+        "mom20_pct": -0.1,
+        "mom60_pct": 17.7,
+        "chg1w_pct": 3.1,
+        "rsi": 52.9,
+        "volatility_pct": 25.6,
+        "from_52w_high_pct": -2.6,
+        "earnings": "2027-02-10",
+        "fundamentals": {
+          "pbr": 2.13,
+          "forward_per": 1.21,
+          "dividend_yield": 2.62
+        },
+        "disclosures": [
+          "2026-12-08 自己株式の取得状況に関するお知らせ"
+        ],
+        "news": [
+          "Japan Has a Lot of Value, This Fund Manager Says. Where He’s Investing.",
+          "ACGL vs. TKOMY: Which Stock Is the Better Value Option?",
+          "eVTOL Partnership Might Change The Case For Investing In Tobu Railway Stock (TSE:9001)"
+        ]
+      },
+      {
+        "code": "7267.T",
+        "name": "本田技研工業",
+        "close": 1928.0,
+        "score": 0.555,
+        "atr": 49.2,
+        "mom20_pct": 5.9,
+        "mom60_pct": 15.8,
+        "chg1w_pct": -0.4,
+        "rsi": 61.7,
+        "volatility_pct": 32.1,
+        "from_52w_high_pct": -0.7,
+        "earnings": "2027-02-10",
+        "fundamentals": {
+          "pbr": 0.62,
+          "forward_per": 8.45,
+          "dividend_yield": 3.63
+        },
+        "disclosures": [
+          "2026-12-23 特定子会社の異動に関するお知らせ",
+          "2026-12-10 代表執行役の異動およびこれに関連する取締役の異動に関するお知らせ"
+        ],
+        "news": [
+          "General Motors (GM) Stock Looks Reasonable Following Its 162% Three Year Run",
+          "Honda Stock And Global Carmakers Facing A 35% Tariff Shock",
+          "Top Midday Stories: Trump Signs China Vehicle Ban, Imposes 15% Tariff on Copper Imports; Anthropic Targeted by Hackers"
+        ]
+      },
+      {
+        "code": "8801.T",
+        "name": "三井不動産",
+        "close": 1659.5,
+        "score": 0.338,
+        "atr": 28.3,
+        "mom20_pct": 9.6,
+        "mom60_pct": 16.4,
+        "chg1w_pct": 2.4,
+        "rsi": 78.0,
+        "volatility_pct": 20.0,
+        "from_52w_high_pct": -20.9,
+        "earnings": "2027-02-05",
+        "fundamentals": {
+          "pbr": 1.33,
+          "per": 16.99,
+          "forward_per": 17.46,
+          "dividend_yield": 2.23
+        },
+        "disclosures": [],
+        "news": [
+          "Mitsui Fudosan (TSE:8801) Stock May Be Undervalued On Fresh Share Buyback News",
+          "Ascott expands tie-up with Mitsui Fudosan for new Tokyo project",
+          "Is Mitsui Fudosan (TSE:8801) Undervalued Or Is Its Recent Bounce Already Priced In?"
+        ]
+      }
+    ],
     "skipped_earnings": [],
     "market": {
-      "ok": false,
-      "bench": 411.2,
-      "ma": 416.2,
+      "ok": true,
+      "bench": 419.3,
+      "ma": 415.5,
       "ma_days": 75,
       "filter_on": true
     },
     "opinions": {
-      "gemini": {
-        "review": "保有ポジションおよび新規取引はなく、全額キャッシュを維持しています。TOPIX ETFが75日移動平均線を下回っており（411.2 < 416.2）、レジームフィルターが正常に機能して新規買いが停止されています。ベンチマークの上昇に対して機会損失はあるものの、下降トレンド下での無駄なエントリーを防ぎ、元本保全が図られています。",
-        "veto": [],
+      "claude": {
+        "review": "初回のため実績はなし（保有0、売買0）。ベンチマークは週+1.97%、年初来+5.25%だったが、資金は全額現金のままで機会損失が出た。候補は高スコアでもRSIが70超の過熱銘柄が多く、材料面の確認で半数を除外した。次回は過熱度と材料の見出しを優先して確認する。",
+        "veto": [
+          {
+            "code": "9434.T",
+            "reason": "RSI79.5・1週+2.9%と過熱。「割高感が出ている」との報道もあり高値掴みのリスク"
+          },
+          {
+            "code": "7733.T",
+            "reason": "FDAの警告書（製造・品質システムの不備）で急落。行政処分型の悪材料"
+          },
+          {
+            "code": "2502.T",
+            "reason": "欧州・アジア太平洋の業績が「計画を下回る」との警告。Diageo案件も遅延"
+          },
+          {
+            "code": "7267.T",
+            "reason": "35%関税ショックの報道と代表執行役の交代が重なり、業績見通しが不透明"
+          },
+          {
+            "code": "5401.T",
+            "reason": "RSI74・1週+5.9%と過熱。予想PER1.32は異常値で指標の信頼性も低い"
+          }
+        ],
         "sell_alerts": [],
         "param_suggestions": {
           "weights": {
             "mom20": 0.05,
             "mom60": 0.15,
             "trend": 0.2,
-            "rsi": 0.1,
+            "rsi": 0.05,
             "volume": 0.05,
-            "lowvol": 0.2,
-            "rev5": 0.1,
-            "high52": 0.15
+            "lowvol": 0.25,
+            "rev5": 0.05,
+            "high52": 0.2
           }
         },
-        "risk_note": "TOPIXが75日線を割り込み下落基調にあります。レジームフィルターにより新規買いは禁止されているため、ルールに従いキャッシュポジションを維持して相場の好転を待ちます。"
-      },
-      "claude": {
-        "review": "先週は地合いフィルターにより新規買いはゼロで、現金100%のまま週間リターンは0%でした。同期間のベンチマークは+1.71%で、累計では0%対+3.21%と劣後しています。ただし保有がないため、銘柄選定ルールの良し悪しは今週の結果からは判断できません。TOPIX ETFは75日線を下回っており、今回の劣後は戦略の失敗というより、資金を入れない判断によるものです。候補・保有・ veto 対象はいずれもなく、今回は材料ベースの判断事項はありません。",
-        "veto": [],
-        "sell_alerts": [],
-        "param_suggestions": {
-          "weights": {
-            "mom20": 0.0,
-            "mom60": 0.15,
-            "trend": 0.2,
-            "rsi": 0.0,
-            "volume": 0.0,
-            "lowvol": 0.3,
-            "rev5": 0.0,
-            "high52": 0.35
-          }
-        },
-        "risk_note": "TOPIX ETFが75日線を下回り新規買い停止中。75日線の回復と地合いフィルター解除を確認するまで発注を控える。"
+        "risk_note": "2月初旬に決算が集中（NTT・日本製鉄・東京海上など）し保有期間中に重なる。関税・政策ニュースで値動きが荒れやすい。過熱銘柄の追随買いは避ける。"
       }
     },
     "errors": {
-      "openai": "RuntimeError: HTTP 429"
+      "openai": "RuntimeError: HTTP 429",
+      "gemini": "RuntimeError: HTTP 503"
     },
     "labels": {
       "openai": "ChatGPT",
@@ -167,12 +426,134 @@
       "claude": "Claude"
     },
     "decision": {
-      "buy": [],
+      "buy": [
+        {
+          "code": "9432.T",
+          "name": "NTT",
+          "ref_price": 187.5,
+          "atr": 2.6,
+          "score": 0.89,
+          "earnings": "2027-02-04",
+          "objections": [],
+          "shares": 1000,
+          "stop_price": 182,
+          "target_price": 198,
+          "order": "寄付で成行買い 1000株 → 約定後にOCO"
+        },
+        {
+          "code": "8766.T",
+          "name": "東京海上HD",
+          "ref_price": 597.2,
+          "atr": 12.2,
+          "score": 0.619,
+          "earnings": "2027-02-10",
+          "objections": [],
+          "shares": 300,
+          "stop_price": 573,
+          "target_price": 646,
+          "order": "寄付で成行買い 300株 → 約定後にOCO"
+        },
+        {
+          "code": "8801.T",
+          "name": "三井不動産",
+          "ref_price": 1659.5,
+          "atr": 28.3,
+          "score": 0.338,
+          "earnings": "2027-02-05",
+          "objections": [],
+          "shares": 100,
+          "stop_price": 1603,
+          "target_price": 1773,
+          "order": "寄付で成行買い 100株 → 約定後にOCO"
+        }
+      ],
       "sell": [],
-      "rejected": [],
-      "note": "TOPIXが移動平均を下回っているため、今週は新規の買いを見送ります（地合いフィルター）",
-      "veto_votes": 2,
-      "all_vetoes": {}
+      "rejected": [
+        {
+          "code": "9434.T",
+          "name": "ソフトバンク",
+          "votes": [
+            {
+              "ai": "claude",
+              "reason": "RSI79.5・1週+2.9%と過熱。「割高感が出ている」との報道もあり高値掴みのリスク"
+            }
+          ]
+        },
+        {
+          "code": "5401.T",
+          "name": "日本製鉄",
+          "votes": [
+            {
+              "ai": "claude",
+              "reason": "RSI74・1週+5.9%と過熱。予想PER1.32は異常値で指標の信頼性も低い"
+            }
+          ]
+        },
+        {
+          "code": "7733.T",
+          "name": "オリンパス",
+          "votes": [
+            {
+              "ai": "claude",
+              "reason": "FDAの警告書（製造・品質システムの不備）で急落。行政処分型の悪材料"
+            }
+          ]
+        },
+        {
+          "code": "2502.T",
+          "name": "アサヒグループHD",
+          "votes": [
+            {
+              "ai": "claude",
+              "reason": "欧州・アジア太平洋の業績が「計画を下回る」との警告。Diageo案件も遅延"
+            }
+          ]
+        },
+        {
+          "code": "7267.T",
+          "name": "本田技研工業",
+          "votes": [
+            {
+              "ai": "claude",
+              "reason": "35%関税ショックの報道と代表執行役の交代が重なり、業績見通しが不透明"
+            }
+          ]
+        }
+      ],
+      "note": "ルールのスコア順に、1つのAIのうち1つ以上が拒否した銘柄を除いて選びました",
+      "veto_votes": 1,
+      "all_vetoes": {
+        "9434.T": [
+          {
+            "ai": "claude",
+            "reason": "RSI79.5・1週+2.9%と過熱。「割高感が出ている」との報道もあり高値掴みのリスク"
+          }
+        ],
+        "7733.T": [
+          {
+            "ai": "claude",
+            "reason": "FDAの警告書（製造・品質システムの不備）で急落。行政処分型の悪材料"
+          }
+        ],
+        "2502.T": [
+          {
+            "ai": "claude",
+            "reason": "欧州・アジア太平洋の業績が「計画を下回る」との警告。Diageo案件も遅延"
+          }
+        ],
+        "7267.T": [
+          {
+            "ai": "claude",
+            "reason": "35%関税ショックの報道と代表執行役の交代が重なり、業績見通しが不透明"
+          }
+        ],
+        "5401.T": [
+          {
+            "ai": "claude",
+            "reason": "RSI74・1週+5.9%と過熱。予想PER1.32は異常値で指標の信頼性も低い"
+          }
+        ]
+      }
     },
     "param_changes": [],
     "params_used": {
@@ -215,445 +596,445 @@
     "veto_edge": {}
   },
   "backtest": {
-    "date": "2026-12-15",
+    "date": "2027-01-02",
     "period": [
-      "2017-12-26",
-      "2024-04-06",
-      "2026-12-15"
+      "2018-01-09",
+      "2024-04-20",
+      "2026-12-30"
     ],
-    "n_configs": 41,
-    "adopted": true,
-    "reason": "見ていない期間（検証期間）でも今の設定を上回ったため採用します",
+    "n_configs": 42,
+    "adopted": false,
+    "reason": "今の設定が学習期間で最も良かったため、そのまま続けます",
     "current": {
       "label": "現在の設定",
       "train": {
-        "cagr": 0.0995,
-        "max_dd": 0.1243,
-        "trades": 310,
+        "cagr": 0.1105,
+        "max_dd": 0.0824,
+        "trades": 365,
         "win_rate": 0.458,
-        "expectancy": 0.0104,
-        "payoff": 1.71,
-        "score": 0.801,
-        "bench_cagr": 0.0901,
+        "expectancy": 0.0096,
+        "payoff": 1.75,
+        "score": 1.341,
+        "bench_cagr": 0.0794,
         "bench_max_dd": 0.3268
       },
       "valid": {
-        "cagr": 0.1605,
-        "max_dd": 0.2761,
-        "trades": 163,
-        "win_rate": 0.454,
-        "expectancy": 0.0138,
-        "payoff": 1.76,
-        "score": 0.581,
-        "bench_cagr": 0.1548,
+        "cagr": 0.1894,
+        "max_dd": 0.1582,
+        "trades": 176,
+        "win_rate": 0.466,
+        "expectancy": 0.0142,
+        "payoff": 1.79,
+        "score": 1.198,
+        "bench_cagr": 0.1872,
         "bench_max_dd": 0.9101
       },
       "all": {
-        "cagr": 0.1176,
-        "max_dd": 0.2866,
-        "trades": 473,
-        "win_rate": 0.457,
-        "expectancy": 0.0115,
-        "payoff": 1.73,
-        "score": 0.41,
-        "bench_cagr": 0.1102,
+        "cagr": 0.1355,
+        "max_dd": 0.1582,
+        "trades": 541,
+        "win_rate": 0.46,
+        "expectancy": 0.0111,
+        "payoff": 1.77,
+        "score": 0.856,
+        "bench_cagr": 0.1123,
         "bench_max_dd": 0.9101
       }
     },
     "best": {
-      "label": "高値圏＋低ボラ／損切りATR×2.0・利確ATR×4.0／地合いあり",
+      "label": "現在の設定",
       "train": {
-        "cagr": 0.1265,
+        "cagr": 0.1105,
         "max_dd": 0.0824,
-        "trades": 366,
-        "win_rate": 0.47,
-        "expectancy": 0.0106,
-        "payoff": 1.73,
-        "score": 1.536,
-        "bench_cagr": 0.0901,
+        "trades": 365,
+        "win_rate": 0.458,
+        "expectancy": 0.0096,
+        "payoff": 1.75,
+        "score": 1.341,
+        "bench_cagr": 0.0794,
         "bench_max_dd": 0.3268
       },
       "valid": {
-        "cagr": 0.1865,
+        "cagr": 0.1894,
         "max_dd": 0.1582,
-        "trades": 179,
-        "win_rate": 0.464,
-        "expectancy": 0.014,
+        "trades": 176,
+        "win_rate": 0.466,
+        "expectancy": 0.0142,
         "payoff": 1.79,
-        "score": 1.179,
-        "bench_cagr": 0.1548,
+        "score": 1.198,
+        "bench_cagr": 0.1872,
         "bench_max_dd": 0.9101
       },
       "all": {
-        "cagr": 0.1447,
+        "cagr": 0.1355,
         "max_dd": 0.1582,
-        "trades": 545,
-        "win_rate": 0.468,
-        "expectancy": 0.0117,
-        "payoff": 1.75,
-        "score": 0.915,
-        "bench_cagr": 0.1102,
+        "trades": 541,
+        "win_rate": 0.46,
+        "expectancy": 0.0111,
+        "payoff": 1.77,
+        "score": 0.856,
+        "bench_cagr": 0.1123,
         "bench_max_dd": 0.9101
       }
     },
     "ranking": [
       {
-        "label": "高値圏＋低ボラ／損切りATR×2.0・利確ATR×4.0／地合いあり",
+        "label": "現在の設定",
         "train": {
-          "cagr": 0.1265,
+          "cagr": 0.1105,
           "max_dd": 0.0824,
-          "trades": 366,
-          "win_rate": 0.47,
-          "expectancy": 0.0106,
-          "payoff": 1.73,
-          "score": 1.536,
-          "bench_cagr": 0.0901,
+          "trades": 365,
+          "win_rate": 0.458,
+          "expectancy": 0.0096,
+          "payoff": 1.75,
+          "score": 1.341,
+          "bench_cagr": 0.0794,
           "bench_max_dd": 0.3268
         },
         "valid": {
-          "cagr": 0.1865,
+          "cagr": 0.1894,
           "max_dd": 0.1582,
-          "trades": 179,
-          "win_rate": 0.464,
-          "expectancy": 0.014,
+          "trades": 176,
+          "win_rate": 0.466,
+          "expectancy": 0.0142,
           "payoff": 1.79,
-          "score": 1.179,
-          "bench_cagr": 0.1548,
+          "score": 1.198,
+          "bench_cagr": 0.1872,
           "bench_max_dd": 0.9101
         },
         "all": {
-          "cagr": 0.1447,
+          "cagr": 0.1355,
           "max_dd": 0.1582,
-          "trades": 545,
-          "win_rate": 0.468,
-          "expectancy": 0.0117,
+          "trades": 541,
+          "win_rate": 0.46,
+          "expectancy": 0.0111,
+          "payoff": 1.77,
+          "score": 0.856,
+          "bench_cagr": 0.1123,
+          "bench_max_dd": 0.9101
+        }
+      },
+      {
+        "label": "高値圏＋低ボラ／損切りATR×2.0・利確ATR×4.0／地合いあり",
+        "train": {
+          "cagr": 0.1105,
+          "max_dd": 0.0824,
+          "trades": 365,
+          "win_rate": 0.458,
+          "expectancy": 0.0096,
           "payoff": 1.75,
-          "score": 0.915,
-          "bench_cagr": 0.1102,
+          "score": 1.341,
+          "bench_cagr": 0.0794,
+          "bench_max_dd": 0.3268
+        },
+        "valid": {
+          "cagr": 0.1894,
+          "max_dd": 0.1582,
+          "trades": 176,
+          "win_rate": 0.466,
+          "expectancy": 0.0142,
+          "payoff": 1.79,
+          "score": 1.198,
+          "bench_cagr": 0.1872,
+          "bench_max_dd": 0.9101
+        },
+        "all": {
+          "cagr": 0.1355,
+          "max_dd": 0.1582,
+          "trades": 541,
+          "win_rate": 0.46,
+          "expectancy": 0.0111,
+          "payoff": 1.77,
+          "score": 0.856,
+          "bench_cagr": 0.1123,
           "bench_max_dd": 0.9101
         }
       },
       {
         "label": "リバーサル重視／損切りATR×3.0・利確ATR×3.0／地合いあり",
         "train": {
-          "cagr": 0.1283,
-          "max_dd": 0.0921,
-          "trades": 323,
-          "win_rate": 0.594,
-          "expectancy": 0.0126,
-          "payoff": 1.09,
-          "score": 1.393,
-          "bench_cagr": 0.0901,
+          "cagr": 0.1114,
+          "max_dd": 0.0953,
+          "trades": 322,
+          "win_rate": 0.578,
+          "expectancy": 0.0111,
+          "payoff": 1.1,
+          "score": 1.169,
+          "bench_cagr": 0.0794,
           "bench_max_dd": 0.3268
         },
         "valid": {
-          "cagr": 0.0541,
+          "cagr": 0.0658,
           "max_dd": 0.1683,
-          "trades": 149,
-          "win_rate": 0.55,
-          "expectancy": 0.0056,
+          "trades": 144,
+          "win_rate": 0.562,
+          "expectancy": 0.0071,
           "payoff": 0.96,
-          "score": 0.321,
-          "bench_cagr": 0.1548,
+          "score": 0.391,
+          "bench_cagr": 0.1872,
           "bench_max_dd": 0.9101
         },
         "all": {
-          "cagr": 0.1062,
+          "cagr": 0.0988,
           "max_dd": 0.1683,
-          "trades": 472,
-          "win_rate": 0.581,
-          "expectancy": 0.0104,
-          "payoff": 1.03,
-          "score": 0.631,
-          "bench_cagr": 0.1102,
-          "bench_max_dd": 0.9101
-        }
-      },
-      {
-        "label": "リバーサル重視／損切りATR×2.0・利確ATR×4.0／地合いなし",
-        "train": {
-          "cagr": 0.1923,
-          "max_dd": 0.1547,
-          "trades": 458,
-          "win_rate": 0.467,
-          "expectancy": 0.0131,
-          "payoff": 1.8,
-          "score": 1.243,
-          "bench_cagr": 0.0901,
-          "bench_max_dd": 0.3268
-        },
-        "valid": {
-          "cagr": 0.183,
-          "max_dd": 0.1686,
-          "trades": 177,
-          "win_rate": 0.469,
-          "expectancy": 0.0145,
-          "payoff": 1.7,
-          "score": 1.085,
-          "bench_cagr": 0.1548,
-          "bench_max_dd": 0.9101
-        },
-        "all": {
-          "cagr": 0.1902,
-          "max_dd": 0.1686,
-          "trades": 635,
-          "win_rate": 0.468,
-          "expectancy": 0.0135,
-          "payoff": 1.77,
-          "score": 1.128,
-          "bench_cagr": 0.1102,
+          "trades": 466,
+          "win_rate": 0.573,
+          "expectancy": 0.0099,
+          "payoff": 1.05,
+          "score": 0.587,
+          "bench_cagr": 0.1123,
           "bench_max_dd": 0.9101
         }
       },
       {
         "label": "低ボラ＋押し目／損切りATR×2.0・利確ATR×4.0／地合いなし",
         "train": {
-          "cagr": 0.1667,
+          "cagr": 0.152,
           "max_dd": 0.1368,
-          "trades": 479,
-          "win_rate": 0.459,
-          "expectancy": 0.0109,
-          "payoff": 1.85,
-          "score": 1.219,
-          "bench_cagr": 0.0901,
+          "trades": 480,
+          "win_rate": 0.452,
+          "expectancy": 0.01,
+          "payoff": 1.84,
+          "score": 1.111,
+          "bench_cagr": 0.0794,
           "bench_max_dd": 0.3268
         },
         "valid": {
-          "cagr": 0.1759,
+          "cagr": 0.2095,
           "max_dd": 0.1287,
-          "trades": 199,
-          "win_rate": 0.452,
-          "expectancy": 0.0114,
-          "payoff": 1.82,
-          "score": 1.366,
-          "bench_cagr": 0.1548,
+          "trades": 198,
+          "win_rate": 0.47,
+          "expectancy": 0.0133,
+          "payoff": 1.81,
+          "score": 1.627,
+          "bench_cagr": 0.1872,
           "bench_max_dd": 0.9101
         },
         "all": {
-          "cagr": 0.1697,
+          "cagr": 0.1699,
           "max_dd": 0.1368,
           "trades": 678,
           "win_rate": 0.457,
           "expectancy": 0.011,
           "payoff": 1.84,
-          "score": 1.241,
-          "bench_cagr": 0.1102,
+          "score": 1.243,
+          "bench_cagr": 0.1123,
           "bench_max_dd": 0.9101
         }
       },
       {
         "label": "リバーサル重視／損切りATR×3.0・利確ATR×3.0／地合いなし",
         "train": {
-          "cagr": 0.2094,
+          "cagr": 0.1913,
           "max_dd": 0.1729,
-          "trades": 436,
-          "win_rate": 0.596,
-          "expectancy": 0.0148,
-          "payoff": 1.13,
-          "score": 1.212,
-          "bench_cagr": 0.0901,
+          "trades": 435,
+          "win_rate": 0.584,
+          "expectancy": 0.0137,
+          "payoff": 1.14,
+          "score": 1.107,
+          "bench_cagr": 0.0794,
           "bench_max_dd": 0.3268
         },
         "valid": {
-          "cagr": 0.2158,
+          "cagr": 0.2461,
           "max_dd": 0.1683,
-          "trades": 179,
-          "win_rate": 0.57,
-          "expectancy": 0.0163,
-          "payoff": 1.17,
-          "score": 1.282,
-          "bench_cagr": 0.1548,
+          "trades": 178,
+          "win_rate": 0.579,
+          "expectancy": 0.0178,
+          "payoff": 1.18,
+          "score": 1.462,
+          "bench_cagr": 0.1872,
           "bench_max_dd": 0.9101
         },
         "all": {
-          "cagr": 0.212,
+          "cagr": 0.2088,
           "max_dd": 0.1729,
-          "trades": 615,
-          "win_rate": 0.589,
-          "expectancy": 0.0152,
-          "payoff": 1.14,
-          "score": 1.226,
-          "bench_cagr": 0.1102,
+          "trades": 613,
+          "win_rate": 0.582,
+          "expectancy": 0.0149,
+          "payoff": 1.15,
+          "score": 1.208,
+          "bench_cagr": 0.1123,
           "bench_max_dd": 0.9101
         }
       },
       {
-        "label": "高値圏＋低ボラ／損切りATR×1.5・利確ATR×3.0／地合いあり",
+        "label": "リバーサル重視／損切りATR×2.0・利確ATR×4.0／地合いなし",
         "train": {
-          "cagr": 0.1041,
-          "max_dd": 0.0907,
-          "trades": 475,
-          "win_rate": 0.446,
-          "expectancy": 0.0069,
-          "payoff": 1.77,
-          "score": 1.148,
-          "bench_cagr": 0.0901,
+          "cagr": 0.1706,
+          "max_dd": 0.1547,
+          "trades": 454,
+          "win_rate": 0.456,
+          "expectancy": 0.0118,
+          "payoff": 1.81,
+          "score": 1.103,
+          "bench_cagr": 0.0794,
           "bench_max_dd": 0.3268
         },
         "valid": {
-          "cagr": 0.1298,
-          "max_dd": 0.1179,
-          "trades": 239,
-          "win_rate": 0.423,
-          "expectancy": 0.0074,
-          "payoff": 1.83,
-          "score": 1.101,
-          "bench_cagr": 0.1548,
+          "cagr": 0.1977,
+          "max_dd": 0.1686,
+          "trades": 178,
+          "win_rate": 0.472,
+          "expectancy": 0.0144,
+          "payoff": 1.67,
+          "score": 1.173,
+          "bench_cagr": 0.1872,
           "bench_max_dd": 0.9101
         },
         "all": {
-          "cagr": 0.1123,
-          "max_dd": 0.1179,
-          "trades": 714,
-          "win_rate": 0.438,
-          "expectancy": 0.0071,
-          "payoff": 1.78,
-          "score": 0.952,
-          "bench_cagr": 0.1102,
+          "cagr": 0.1798,
+          "max_dd": 0.1686,
+          "trades": 632,
+          "win_rate": 0.46,
+          "expectancy": 0.0126,
+          "payoff": 1.77,
+          "score": 1.066,
+          "bench_cagr": 0.1123,
           "bench_max_dd": 0.9101
         }
       },
       {
         "label": "高値圏＋低ボラ／損切りATR×2.0・利確ATR×4.0／地合いなし",
         "train": {
-          "cagr": 0.1974,
+          "cagr": 0.1806,
           "max_dd": 0.1745,
-          "trades": 500,
-          "win_rate": 0.47,
-          "expectancy": 0.012,
-          "payoff": 1.78,
-          "score": 1.131,
-          "bench_cagr": 0.0901,
+          "trades": 499,
+          "win_rate": 0.461,
+          "expectancy": 0.0113,
+          "payoff": 1.8,
+          "score": 1.035,
+          "bench_cagr": 0.0794,
           "bench_max_dd": 0.3268
         },
         "valid": {
-          "cagr": 0.1466,
+          "cagr": 0.1565,
           "max_dd": 0.1263,
-          "trades": 202,
-          "win_rate": 0.441,
-          "expectancy": 0.0101,
-          "payoff": 1.75,
-          "score": 1.161,
-          "bench_cagr": 0.1548,
+          "trades": 203,
+          "win_rate": 0.443,
+          "expectancy": 0.0104,
+          "payoff": 1.74,
+          "score": 1.239,
+          "bench_cagr": 0.1872,
           "bench_max_dd": 0.9101
         },
         "all": {
-          "cagr": 0.1825,
+          "cagr": 0.1752,
           "max_dd": 0.1745,
           "trades": 702,
-          "win_rate": 0.462,
-          "expectancy": 0.0115,
-          "payoff": 1.76,
-          "score": 1.046,
-          "bench_cagr": 0.1102,
+          "win_rate": 0.456,
+          "expectancy": 0.011,
+          "payoff": 1.78,
+          "score": 1.004,
+          "bench_cagr": 0.1123,
+          "bench_max_dd": 0.9101
+        }
+      },
+      {
+        "label": "高値圏＋低ボラ／損切りATR×1.5・利確ATR×3.0／地合いあり",
+        "train": {
+          "cagr": 0.0919,
+          "max_dd": 0.0907,
+          "trades": 472,
+          "win_rate": 0.434,
+          "expectancy": 0.0062,
+          "payoff": 1.79,
+          "score": 1.013,
+          "bench_cagr": 0.0794,
+          "bench_max_dd": 0.3268
+        },
+        "valid": {
+          "cagr": 0.1301,
+          "max_dd": 0.1179,
+          "trades": 238,
+          "win_rate": 0.424,
+          "expectancy": 0.0076,
+          "payoff": 1.83,
+          "score": 1.103,
+          "bench_cagr": 0.1872,
+          "bench_max_dd": 0.9101
+        },
+        "all": {
+          "cagr": 0.1047,
+          "max_dd": 0.1179,
+          "trades": 710,
+          "win_rate": 0.431,
+          "expectancy": 0.0067,
+          "payoff": 1.8,
+          "score": 0.888,
+          "bench_cagr": 0.1123,
+          "bench_max_dd": 0.9101
+        }
+      },
+      {
+        "label": "AIの提案（重み）",
+        "train": {
+          "cagr": 0.096,
+          "max_dd": 0.098,
+          "trades": 365,
+          "win_rate": 0.449,
+          "expectancy": 0.0086,
+          "payoff": 1.72,
+          "score": 0.979,
+          "bench_cagr": 0.0794,
+          "bench_max_dd": 0.3268
+        },
+        "valid": {
+          "cagr": 0.1519,
+          "max_dd": 0.157,
+          "trades": 169,
+          "win_rate": 0.444,
+          "expectancy": 0.0123,
+          "payoff": 1.81,
+          "score": 0.967,
+          "bench_cagr": 0.1872,
+          "bench_max_dd": 0.9101
+        },
+        "all": {
+          "cagr": 0.1138,
+          "max_dd": 0.157,
+          "trades": 534,
+          "win_rate": 0.448,
+          "expectancy": 0.0098,
+          "payoff": 1.75,
+          "score": 0.725,
+          "bench_cagr": 0.1123,
           "bench_max_dd": 0.9101
         }
       },
       {
         "label": "リバーサル重視／損切りATR×1.5・利確ATR×3.0／地合いなし",
         "train": {
-          "cagr": 0.1486,
+          "cagr": 0.1331,
           "max_dd": 0.1371,
-          "trades": 625,
-          "win_rate": 0.426,
-          "expectancy": 0.0075,
-          "payoff": 1.87,
-          "score": 1.084,
-          "bench_cagr": 0.0901,
+          "trades": 624,
+          "win_rate": 0.417,
+          "expectancy": 0.0069,
+          "payoff": 1.88,
+          "score": 0.97,
+          "bench_cagr": 0.0794,
           "bench_max_dd": 0.3268
         },
         "valid": {
-          "cagr": 0.3304,
+          "cagr": 0.354,
           "max_dd": 0.1404,
-          "trades": 240,
-          "win_rate": 0.471,
-          "expectancy": 0.0172,
-          "payoff": 1.96,
-          "score": 2.353,
-          "bench_cagr": 0.1548,
+          "trades": 238,
+          "win_rate": 0.479,
+          "expectancy": 0.0179,
+          "payoff": 1.94,
+          "score": 2.521,
+          "bench_cagr": 0.1872,
           "bench_max_dd": 0.9101
         },
         "all": {
-          "cagr": 0.201,
+          "cagr": 0.1968,
           "max_dd": 0.1404,
-          "trades": 865,
-          "win_rate": 0.438,
-          "expectancy": 0.0102,
-          "payoff": 1.92,
-          "score": 1.432,
-          "bench_cagr": 0.1102,
-          "bench_max_dd": 0.9101
-        }
-      },
-      {
-        "label": "バランス／損切りATR×3.0・利確ATR×3.0／地合いあり",
-        "train": {
-          "cagr": 0.1217,
-          "max_dd": 0.1127,
-          "trades": 318,
-          "win_rate": 0.588,
-          "expectancy": 0.0124,
-          "payoff": 1.08,
-          "score": 1.081,
-          "bench_cagr": 0.0901,
-          "bench_max_dd": 0.3268
-        },
-        "valid": {
-          "cagr": 0.0968,
-          "max_dd": 0.1662,
-          "trades": 156,
-          "win_rate": 0.558,
-          "expectancy": 0.0092,
-          "payoff": 1.01,
-          "score": 0.582,
-          "bench_cagr": 0.1548,
-          "bench_max_dd": 0.9101
-        },
-        "all": {
-          "cagr": 0.1147,
-          "max_dd": 0.1662,
-          "trades": 474,
-          "win_rate": 0.578,
-          "expectancy": 0.0114,
-          "payoff": 1.04,
-          "score": 0.69,
-          "bench_cagr": 0.1102,
-          "bench_max_dd": 0.9101
-        }
-      },
-      {
-        "label": "高値圏＋低ボラ／損切りATR×3.0・利確ATR×3.0／地合いあり",
-        "train": {
-          "cagr": 0.1141,
-          "max_dd": 0.1071,
-          "trades": 346,
-          "win_rate": 0.595,
-          "expectancy": 0.0105,
-          "payoff": 1.02,
-          "score": 1.065,
-          "bench_cagr": 0.0901,
-          "bench_max_dd": 0.3268
-        },
-        "valid": {
-          "cagr": 0.2155,
-          "max_dd": 0.1517,
-          "trades": 169,
-          "win_rate": 0.586,
-          "expectancy": 0.0168,
-          "payoff": 1.19,
-          "score": 1.42,
-          "bench_cagr": 0.1548,
-          "bench_max_dd": 0.9101
-        },
-        "all": {
-          "cagr": 0.1442,
-          "max_dd": 0.1517,
-          "trades": 515,
-          "win_rate": 0.592,
-          "expectancy": 0.0126,
-          "payoff": 1.08,
-          "score": 0.951,
-          "bench_cagr": 0.1102,
+          "trades": 862,
+          "win_rate": 0.434,
+          "expectancy": 0.0099,
+          "payoff": 1.93,
+          "score": 1.402,
+          "bench_cagr": 0.1123,
           "bench_max_dd": 0.9101
         }
       }

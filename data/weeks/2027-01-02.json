@@ -1,0 +1,443 @@
+{
+  "date": "2027-01-02",
+  "mode": "paper",
+  "check": {
+    "date": "2027-01-02",
+    "equity": 1000000,
+    "week_return": 0.0,
+    "bench_week_return": 0.0197,
+    "cum_return": 0.0,
+    "bench_cum_return": 0.0525,
+    "closed_trades": 0,
+    "recent_trades": [],
+    "proposal_eval": {},
+    "veto_edge": {}
+  },
+  "candidates": [
+    {
+      "code": "9432.T",
+      "name": "NTT",
+      "close": 187.5,
+      "score": 0.89,
+      "atr": 2.6,
+      "mom20_pct": 11.7,
+      "mom60_pct": 10.4,
+      "chg1w_pct": 4.7,
+      "rsi": 78.9,
+      "volatility_pct": 16.4,
+      "from_52w_high_pct": 0.0,
+      "earnings": "2027-02-04",
+      "fundamentals": {
+        "pbr": 1.53,
+        "per": 16.33,
+        "forward_per": 12.89,
+        "dividend_yield": 2.88
+      },
+      "disclosures": [
+        "2026-12-15 （開示事項の経過）投資有価証券の売却に関するお知らせ"
+      ],
+      "news": [
+        "The Bet NTT (TSE:9432) Holders Made",
+        "Core Scientific (CORZ) Names Brittany Miller COO For AI Data Center Push",
+        "NTT Taps JV Partners to Speed Up Data Center Push"
+      ]
+    },
+    {
+      "code": "9434.T",
+      "name": "ソフトバンク",
+      "close": 258.1,
+      "score": 0.869,
+      "atr": 3.6,
+      "mom20_pct": 10.0,
+      "mom60_pct": 8.7,
+      "chg1w_pct": 2.9,
+      "rsi": 79.5,
+      "volatility_pct": 14.9,
+      "from_52w_high_pct": 0.0,
+      "earnings": "2027-02-09",
+      "fundamentals": {
+        "pbr": 3.97,
+        "per": 22.21,
+        "forward_per": 22.27,
+        "dividend_yield": 3.37
+      },
+      "disclosures": [],
+      "news": [
+        "Starlink Mobile V2 Promises SoftBank Users “Native Calls, High-Speed Apps, Streaming.” Will Verizon and AT&T Have to Sign Up Too?",
+        "Is SoftBank (TSE:9434) Undervalued On Its AI INNOVENDOR Push?",
+        "SoftBank (TSE:9434) Stock Looks Fully Priced As Its 114% Run Continues"
+      ]
+    },
+    {
+      "code": "5401.T",
+      "name": "日本製鉄",
+      "close": 735.8,
+      "score": 0.832,
+      "atr": 11.4,
+      "mom20_pct": 6.0,
+      "mom60_pct": 14.5,
+      "chg1w_pct": 5.9,
+      "rsi": 74.0,
+      "volatility_pct": 19.5,
+      "from_52w_high_pct": 0.0,
+      "earnings": "2027-02-04",
+      "fundamentals": {
+        "pbr": 0.66,
+        "per": 10.67,
+        "forward_per": 1.32,
+        "dividend_yield": 3.26
+      },
+      "disclosures": [
+        "2026-12-04 （開示事項の経過）当社子会社による自己株式の公開買付け及び当社による応募に関するお知らせ"
+      ],
+      "news": [
+        "Trump's government portfolio set to end 2026 with stakes in 41 companies after 30 additions this year",
+        "Washington Can Veto U.S. Steel “Despite Owning 0%,” per a Historian. Intel Holders Should Read Their Own Fine Print",
+        "Nvidia’s Trump Bump May Be Fleeting, Judging by the Administration’s Past Picks"
+      ]
+    },
+    {
+      "code": "7733.T",
+      "name": "オリンパス",
+      "close": 2000.0,
+      "score": 0.646,
+      "atr": 36.2,
+      "mom20_pct": 1.5,
+      "mom60_pct": 2.1,
+      "chg1w_pct": 1.2,
+      "rsi": 62.5,
+      "volatility_pct": 14.0,
+      "from_52w_high_pct": -8.6,
+      "earnings": "2027-02-12",
+      "fundamentals": {
+        "pbr": 2.81,
+        "per": 23.8,
+        "forward_per": 15.92,
+        "dividend_yield": 1.5
+      },
+      "disclosures": [],
+      "news": [
+        "Olympus (TSE:7733) Stock Looks Reasonable As Shares Sit 28% Lower",
+        "Olympus’ shares plunge following FDA warning letter over manufacturing failures",
+        "Olympus shares hit 12-week low after FDA warning over quality systems"
+      ]
+    },
+    {
+      "code": "2502.T",
+      "name": "アサヒグループHD",
+      "close": 1759.0,
+      "score": 0.62,
+      "atr": 24.1,
+      "mom20_pct": -0.2,
+      "mom60_pct": 13.9,
+      "chg1w_pct": 1.0,
+      "rsi": 33.5,
+      "volatility_pct": 12.3,
+      "from_52w_high_pct": -2.9,
+      "earnings": "2027-02-12",
+      "fundamentals": {
+        "pbr": 0.83,
+        "per": 14.44,
+        "forward_per": 12.29,
+        "dividend_yield": 3.52
+      },
+      "disclosures": [
+        "2026-12-22 （開示事項の変更）Diageo社の東アフリカ事業の株式取得日程に関するお知らせ",
+        "2026-12-07 業績連動型株式報酬制度に係る自己株式の処分に関するお知らせ",
+        "2026-12-07 株式報酬制度における株式取得に係る事項の決定に関するお知らせ"
+      ],
+      "news": [
+        "Completion of Diageo-Asahi Kenya deal delayed",
+        "Asahi Group Holdings (TSE:2502) Stock Still Looks Below Fair Value On Earnings",
+        "Asahi warns Europe, Asia Pacific tracking “below plan”"
+      ]
+    },
+    {
+      "code": "8766.T",
+      "name": "東京海上HD",
+      "close": 597.2,
+      "score": 0.619,
+      "atr": 12.2,
+      "mom20_pct": -0.1,
+      "mom60_pct": 17.7,
+      "chg1w_pct": 3.1,
+      "rsi": 52.9,
+      "volatility_pct": 25.6,
+      "from_52w_high_pct": -2.6,
+      "earnings": "2027-02-10",
+      "fundamentals": {
+        "pbr": 2.13,
+        "forward_per": 1.21,
+        "dividend_yield": 2.62
+      },
+      "disclosures": [
+        "2026-12-08 自己株式の取得状況に関するお知らせ"
+      ],
+      "news": [
+        "Japan Has a Lot of Value, This Fund Manager Says. Where He’s Investing.",
+        "ACGL vs. TKOMY: Which Stock Is the Better Value Option?",
+        "eVTOL Partnership Might Change The Case For Investing In Tobu Railway Stock (TSE:9001)"
+      ]
+    },
+    {
+      "code": "7267.T",
+      "name": "本田技研工業",
+      "close": 1928.0,
+      "score": 0.555,
+      "atr": 49.2,
+      "mom20_pct": 5.9,
+      "mom60_pct": 15.8,
+      "chg1w_pct": -0.4,
+      "rsi": 61.7,
+      "volatility_pct": 32.1,
+      "from_52w_high_pct": -0.7,
+      "earnings": "2027-02-10",
+      "fundamentals": {
+        "pbr": 0.62,
+        "forward_per": 8.45,
+        "dividend_yield": 3.63
+      },
+      "disclosures": [
+        "2026-12-23 特定子会社の異動に関するお知らせ",
+        "2026-12-10 代表執行役の異動およびこれに関連する取締役の異動に関するお知らせ"
+      ],
+      "news": [
+        "General Motors (GM) Stock Looks Reasonable Following Its 162% Three Year Run",
+        "Honda Stock And Global Carmakers Facing A 35% Tariff Shock",
+        "Top Midday Stories: Trump Signs China Vehicle Ban, Imposes 15% Tariff on Copper Imports; Anthropic Targeted by Hackers"
+      ]
+    },
+    {
+      "code": "8801.T",
+      "name": "三井不動産",
+      "close": 1659.5,
+      "score": 0.338,
+      "atr": 28.3,
+      "mom20_pct": 9.6,
+      "mom60_pct": 16.4,
+      "chg1w_pct": 2.4,
+      "rsi": 78.0,
+      "volatility_pct": 20.0,
+      "from_52w_high_pct": -20.9,
+      "earnings": "2027-02-05",
+      "fundamentals": {
+        "pbr": 1.33,
+        "per": 16.99,
+        "forward_per": 17.46,
+        "dividend_yield": 2.23
+      },
+      "disclosures": [],
+      "news": [
+        "Mitsui Fudosan (TSE:8801) Stock May Be Undervalued On Fresh Share Buyback News",
+        "Ascott expands tie-up with Mitsui Fudosan for new Tokyo project",
+        "Is Mitsui Fudosan (TSE:8801) Undervalued Or Is Its Recent Bounce Already Priced In?"
+      ]
+    }
+  ],
+  "skipped_earnings": [],
+  "market": {
+    "ok": true,
+    "bench": 419.3,
+    "ma": 415.5,
+    "ma_days": 75,
+    "filter_on": true
+  },
+  "opinions": {
+    "claude": {
+      "review": "初回のため実績はなし（保有0、売買0）。ベンチマークは週+1.97%、年初来+5.25%だったが、資金は全額現金のままで機会損失が出た。候補は高スコアでもRSIが70超の過熱銘柄が多く、材料面の確認で半数を除外した。次回は過熱度と材料の見出しを優先して確認する。",
+      "veto": [
+        {
+          "code": "9434.T",
+          "reason": "RSI79.5・1週+2.9%と過熱。「割高感が出ている」との報道もあり高値掴みのリスク"
+        },
+        {
+          "code": "7733.T",
+          "reason": "FDAの警告書（製造・品質システムの不備）で急落。行政処分型の悪材料"
+        },
+        {
+          "code": "2502.T",
+          "reason": "欧州・アジア太平洋の業績が「計画を下回る」との警告。Diageo案件も遅延"
+        },
+        {
+          "code": "7267.T",
+          "reason": "35%関税ショックの報道と代表執行役の交代が重なり、業績見通しが不透明"
+        },
+        {
+          "code": "5401.T",
+          "reason": "RSI74・1週+5.9%と過熱。予想PER1.32は異常値で指標の信頼性も低い"
+        }
+      ],
+      "sell_alerts": [],
+      "param_suggestions": {
+        "weights": {
+          "mom20": 0.05,
+          "mom60": 0.15,
+          "trend": 0.2,
+          "rsi": 0.05,
+          "volume": 0.05,
+          "lowvol": 0.25,
+          "rev5": 0.05,
+          "high52": 0.2
+        }
+      },
+      "risk_note": "2月初旬に決算が集中（NTT・日本製鉄・東京海上など）し保有期間中に重なる。関税・政策ニュースで値動きが荒れやすい。過熱銘柄の追随買いは避ける。"
+    }
+  },
+  "errors": {
+    "openai": "RuntimeError: HTTP 429",
+    "gemini": "RuntimeError: HTTP 503"
+  },
+  "labels": {
+    "openai": "ChatGPT",
+    "gemini": "Gemini",
+    "claude": "Claude"
+  },
+  "decision": {
+    "buy": [
+      {
+        "code": "9432.T",
+        "name": "NTT",
+        "ref_price": 187.5,
+        "atr": 2.6,
+        "score": 0.89,
+        "earnings": "2027-02-04",
+        "objections": [],
+        "shares": 1000,
+        "stop_price": 182,
+        "target_price": 198,
+        "order": "寄付で成行買い 1000株 → 約定後にOCO"
+      },
+      {
+        "code": "8766.T",
+        "name": "東京海上HD",
+        "ref_price": 597.2,
+        "atr": 12.2,
+        "score": 0.619,
+        "earnings": "2027-02-10",
+        "objections": [],
+        "shares": 300,
+        "stop_price": 573,
+        "target_price": 646,
+        "order": "寄付で成行買い 300株 → 約定後にOCO"
+      },
+      {
+        "code": "8801.T",
+        "name": "三井不動産",
+        "ref_price": 1659.5,
+        "atr": 28.3,
+        "score": 0.338,
+        "earnings": "2027-02-05",
+        "objections": [],
+        "shares": 100,
+        "stop_price": 1603,
+        "target_price": 1773,
+        "order": "寄付で成行買い 100株 → 約定後にOCO"
+      }
+    ],
+    "sell": [],
+    "rejected": [
+      {
+        "code": "9434.T",
+        "name": "ソフトバンク",
+        "votes": [
+          {
+            "ai": "claude",
+            "reason": "RSI79.5・1週+2.9%と過熱。「割高感が出ている」との報道もあり高値掴みのリスク"
+          }
+        ]
+      },
+      {
+        "code": "5401.T",
+        "name": "日本製鉄",
+        "votes": [
+          {
+            "ai": "claude",
+            "reason": "RSI74・1週+5.9%と過熱。予想PER1.32は異常値で指標の信頼性も低い"
+          }
+        ]
+      },
+      {
+        "code": "7733.T",
+        "name": "オリンパス",
+        "votes": [
+          {
+            "ai": "claude",
+            "reason": "FDAの警告書（製造・品質システムの不備）で急落。行政処分型の悪材料"
+          }
+        ]
+      },
+      {
+        "code": "2502.T",
+        "name": "アサヒグループHD",
+        "votes": [
+          {
+            "ai": "claude",
+            "reason": "欧州・アジア太平洋の業績が「計画を下回る」との警告。Diageo案件も遅延"
+          }
+        ]
+      },
+      {
+        "code": "7267.T",
+        "name": "本田技研工業",
+        "votes": [
+          {
+            "ai": "claude",
+            "reason": "35%関税ショックの報道と代表執行役の交代が重なり、業績見通しが不透明"
+          }
+        ]
+      }
+    ],
+    "note": "ルールのスコア順に、1つのAIのうち1つ以上が拒否した銘柄を除いて選びました",
+    "veto_votes": 1,
+    "all_vetoes": {
+      "9434.T": [
+        {
+          "ai": "claude",
+          "reason": "RSI79.5・1週+2.9%と過熱。「割高感が出ている」との報道もあり高値掴みのリスク"
+        }
+      ],
+      "7733.T": [
+        {
+          "ai": "claude",
+          "reason": "FDAの警告書（製造・品質システムの不備）で急落。行政処分型の悪材料"
+        }
+      ],
+      "2502.T": [
+        {
+          "ai": "claude",
+          "reason": "欧州・アジア太平洋の業績が「計画を下回る」との警告。Diageo案件も遅延"
+        }
+      ],
+      "7267.T": [
+        {
+          "ai": "claude",
+          "reason": "35%関税ショックの報道と代表執行役の交代が重なり、業績見通しが不透明"
+        }
+      ],
+      "5401.T": [
+        {
+          "ai": "claude",
+          "reason": "RSI74・1週+5.9%と過熱。予想PER1.32は異常値で指標の信頼性も低い"
+        }
+      ]
+    }
+  },
+  "param_changes": [],
+  "params_used": {
+    "weights": {
+      "mom20": 0.0,
+      "mom60": 0.15,
+      "trend": 0.2,
+      "rsi": 0.0,
+      "volume": 0.0,
+      "lowvol": 0.3,
+      "rev5": 0.0,
+      "high52": 0.35
+    },
+    "atr_stop_mult": 2.0,
+    "atr_target_mult": 4.0,
+    "regime_filter": true,
+    "regime_ma": 75,
+    "source": "2026-12-15 の過去検証で採用：高値圏＋低ボラ／損切りATR×2.0・利確ATR×4.0／地合いあり"
+  }
+}
